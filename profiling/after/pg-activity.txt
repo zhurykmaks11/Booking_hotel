@@ -1,0 +1,21 @@
+# з'єднання застосунку з PostgreSQL кожні 2 с: active — виконує запит, idle — вільне в пулі Prisma
+00:16:50 database_primary idle=9
+00:16:50 database_replica idle=3
+00:16:53 database_primary idle=9
+00:16:53 database_replica idle=3
+00:16:56 database_primary idle=9
+00:16:56 database_replica idle=3
+00:16:59 database_primary idle=9
+00:17:00 database_replica idle=3
+00:17:02 database_primary idle=9
+00:17:03 database_replica idle=3
+00:17:05 database_primary idle=9
+00:17:06 database_replica idle=3
+00:17:08 database_primary idle=9
+00:17:09 database_replica idle=3
+00:17:11 database_primary idle=9
+00:17:12 database_replica idle=3
+00:17:14 database_primary idle=9
+00:17:15 database_replica idle=3
+00:17:18 database_primary idle=9
+00:17:18 database_replica idle=3

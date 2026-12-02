@@ -1,0 +1,879 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1437" font-family="Consolas,monospace" font-size="11">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="8" y="18" font-size="15" font-family="Segoe UI,sans-serif">Lab 9 — after: сценарій A (100 VUs), api-1</text>
+<text x="8" y="36" fill="#555" font-family="Segoe UI,sans-serif">CPU main thread 11.0 с із 30.0 с; ширина = частка CPU. Кольори: помаранчевий — наш код, червоний — GC, сірий — V8/native, бірюзовий — Node.js core, інші — пакети npm. Наведіть на блок — підказка.</text>
+<g><title>(root) [V8 / native (program)] — total 100.0%, self 0.0%</title><rect x="0.0" y="1416" width="1799.7" height="16" fill="#bab0ac" rx="1"/><text x="2.0" y="1428">(root)</text></g>
+<g><title>(anonymous) @nestjs/core/router/router-execution-context.js:40 [@nestjs/core] — total 3.5%, self 0.0%</title><rect x="0.0" y="1399" width="63.0" height="16" fill="#ff9da7" rx="1"/><text x="2.0" y="1411">(anonymo…</text></g>
+<g><title>(anonymous) @nestjs/core/router/router-execution-context.js:173 [@nestjs/core] — total 3.5%, self 0.2%</title><rect x="0.0" y="1382" width="62.4" height="16" fill="#ff9da7" rx="1"/><text x="2.0" y="1394">(anonymo…</text></g>
+<g><title>transformToResult @nestjs/core/router/router-response-controller.js:31 [@nestjs/core] — total 3.3%, self 0.1%</title><rect x="0.0" y="1365" width="59.3" height="16" fill="#ff9da7" rx="1"/><text x="2.0" y="1377">transfo…</text></g>
+<g><title>lastValueFrom rxjs/dist/cjs/internal/lastValueFrom.js:5 [rxjs] — total 3.2%, self 0.1%</title><rect x="0.0" y="1348" width="57.6" height="16" fill="#a0cbe8" rx="1"/><text x="2.0" y="1360">lastVal…</text></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/lastValueFrom.js:7 [rxjs] — total 3.1%, self 0.1%</title><rect x="0.0" y="1331" width="55.2" height="16" fill="#a0cbe8" rx="1"/><text x="2.0" y="1343">(anonym…</text></g>
+<g><title>Observable.subscribe rxjs/dist/cjs/internal/Observable.js:23 [rxjs] — total 3.0%, self 0.1%</title><rect x="0.1" y="1314" width="53.9" height="16" fill="#a0cbe8" rx="1"/><text x="2.1" y="1326">Observa…</text></g>
+<g><title>errorContext rxjs/dist/cjs/internal/util/errorContext.js:6 [rxjs] — total 2.9%, self 0.0%</title><rect x="0.1" y="1297" width="51.1" height="16" fill="#a0cbe8" rx="1"/><text x="2.1" y="1309">errorC…</text></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/Observable.js:26 [rxjs] — total 2.9%, self 0.0%</title><rect x="0.1" y="1280" width="51.0" height="16" fill="#a0cbe8" rx="1"/><text x="2.1" y="1292">(anony…</text></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/util/lift.js:12 [rxjs] — total 2.8%, self 0.0%</title><rect x="0.1" y="1263" width="50.8" height="16" fill="#a0cbe8" rx="1"/><text x="2.1" y="1275">(anony…</text></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/operators/mergeMap.js:17 [rxjs] — total 2.8%, self 0.0%</title><rect x="0.1" y="1246" width="50.6" height="16" fill="#a0cbe8" rx="1"/><text x="2.1" y="1258">(anony…</text></g>
+<g><title>mergeInternals rxjs/dist/cjs/internal/operators/mergeInternals.js:7 [rxjs] — total 2.8%, self 0.1%</title><rect x="0.1" y="1229" width="49.7" height="16" fill="#a0cbe8" rx="1"/><text x="2.1" y="1241">mergeI…</text></g>
+<g><title>createOperatorSubscriber rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:20 [rxjs] — total 0.1%, self 0.1%</title><rect x="0.1" y="1212" width="1.6" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>OperatorSubscriber rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:26 [rxjs] — total 0.0%, self 0.0%</title><rect x="0.1" y="1195" width="0.4" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Observable.subscribe rxjs/dist/cjs/internal/Observable.js:23 [rxjs] — total 2.6%, self 0.0%</title><rect x="2.0" y="1212" width="46.9" height="16" fill="#a0cbe8" rx="1"/><text x="4.0" y="1224">Obser…</text></g>
+<g><title>errorContext rxjs/dist/cjs/internal/util/errorContext.js:6 [rxjs] — total 2.6%, self 0.0%</title><rect x="2.0" y="1195" width="46.9" height="16" fill="#a0cbe8" rx="1"/><text x="4.0" y="1207">error…</text></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/Observable.js:26 [rxjs] — total 2.6%, self 0.0%</title><rect x="2.0" y="1178" width="46.9" height="16" fill="#a0cbe8" rx="1"/><text x="4.0" y="1190">(anon…</text></g>
+<g><title>Observable._trySubscribe rxjs/dist/cjs/internal/Observable.js:39 [rxjs] — total 2.6%, self 0.0%</title><rect x="2.0" y="1161" width="46.9" height="16" fill="#a0cbe8" rx="1"/><text x="4.0" y="1173">Obser…</text></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/observable/defer.js:7 [rxjs] — total 2.6%, self 0.0%</title><rect x="2.0" y="1144" width="45.8" height="16" fill="#a0cbe8" rx="1"/><text x="4.0" y="1156">(anon…</text></g>
+<g><title>(anonymous) @nestjs/core/interceptors/interceptors-consumer.js:25 [@nestjs/core] — total 2.4%, self 0.1%</title><rect x="2.0" y="1127" width="43.2" height="16" fill="#ff9da7" rx="1"/><text x="4.0" y="1139">(anon…</text></g>
+<g><title>nextFn @nestjs/core/interceptors/interceptors-consumer.js:16 [@nestjs/core] — total 2.3%, self 0.1%</title><rect x="2.0" y="1110" width="41.2" height="16" fill="#ff9da7" rx="1"/><text x="4.0" y="1122">nextF…</text></g>
+<g><title>intercept observability/failure-injection.interceptor.js:15 [app: observability/failure-injection.interceptor] — total 2.2%, self 0.1%</title><rect x="2.2" y="1093" width="39.5" height="16" fill="#f28e2b" rx="1"/><text x="4.2" y="1105">inte…</text></g>
+<g><title>handle @nestjs/core/interceptors/interceptors-consumer.js:21 [@nestjs/core] — total 2.1%, self 0.6%</title><rect x="2.2" y="1076" width="38.0" height="16" fill="#ff9da7" rx="1"/><text x="4.2" y="1088">hand…</text></g>
+<g><title>bind node:async_hooks:287 [Node.js core (node:*)] — total 1.5%, self 0.1%</title><rect x="2.2" y="1059" width="26.5" height="16" fill="#76b7b2" rx="1"/><text x="4.2" y="1071">bi…</text></g>
+<g><title>AsyncResource node:async_hooks:181 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="2.2" y="1042" width="2.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>bind node:async_hooks:251 [Node.js core (node:*)] — total 1.2%, self 0.9%</title><rect x="4.8" y="1042" width="21.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>deprecate node:internal/util:177 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="4.8" y="1025" width="0.7" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>set Navigator [V8 / native (program)] — total 0.3%, self 0.3%</title><rect x="5.8" y="1025" width="4.8" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>Observable.subscribe rxjs/dist/cjs/internal/Observable.js:23 [rxjs] — total 0.1%, self 0.0%</title><rect x="45.8" y="1127" width="1.2" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>errorContext rxjs/dist/cjs/internal/util/errorContext.js:6 [rxjs] — total 0.1%, self 0.0%</title><rect x="45.8" y="1110" width="1.1" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/Observable.js:26 [rxjs] — total 0.0%, self 0.0%</title><rect x="45.8" y="1093" width="0.3" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Observable._trySubscribe rxjs/dist/cjs/internal/Observable.js:39 [rxjs] — total 0.0%, self 0.0%</title><rect x="45.8" y="1076" width="0.2" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/observable/innerFrom.js:116 [rxjs] — total 0.0%, self 0.0%</title><rect x="45.8" y="1059" width="0.2" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>SafeSubscriber rxjs/dist/cjs/internal/Subscriber.js:149 [rxjs] — total 0.0%, self 0.0%</title><rect x="51.9" y="1297" width="0.4" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) @nestjs/core/router/router-execution-context.js:36 [@nestjs/core] — total 8.3%, self 0.2%</title><rect x="63.3" y="1399" width="148.4" height="16" fill="#ff9da7" rx="1"/><text x="65.3" y="1411">(anonymous) @nestjs/co…</text></g>
+<g><title>findOne hotels/hotels.controller.js:32 [app: hotels/hotels.controller] — total 3.2%, self 0.0%</title><rect x="63.3" y="1382" width="57.4" height="16" fill="#f28e2b" rx="1"/><text x="65.3" y="1394">findOne…</text></g>
+<g><title>findOneCached hotels/hotels.service.js:47 [app: hotels/hotels.service] — total 3.2%, self 0.1%</title><rect x="63.3" y="1365" width="57.2" height="16" fill="#f28e2b" rx="1"/><text x="65.3" y="1377">findOne…</text></g>
+<g><title>getOrLoad resilience/resilient-cache.service.js:36 [app: resilience/resilient-cache.service] — total 3.1%, self 0.2%</title><rect x="63.3" y="1348" width="56.0" height="16" fill="#f28e2b" rx="1"/><text x="65.3" y="1360">getOrLo…</text></g>
+<g><title>lookup resilience/resilient-cache.service.js:62 [app: resilience/resilient-cache.service] — total 2.9%, self 0.0%</title><rect x="63.9" y="1331" width="52.3" height="16" fill="#f28e2b" rx="1"/><text x="65.9" y="1343">lookup…</text></g>
+<g><title>read resilience/resilient-cache.service.js:179 [app: resilience/resilient-cache.service] — total 2.9%, self 0.0%</title><rect x="63.9" y="1314" width="51.8" height="16" fill="#f28e2b" rx="1"/><text x="65.9" y="1326">read r…</text></g>
+<g><title>(anonymous) ioredis/built/utils/Commander.js:74 [ioredis] — total 2.9%, self 0.1%</title><rect x="63.9" y="1297" width="51.4" height="16" fill="#ff9da7" rx="1"/><text x="65.9" y="1309">(anony…</text></g>
+<g><title>Command ioredis/built/Command.js:37 [ioredis] — total 0.2%, self 0.2%</title><rect x="63.9" y="1280" width="2.8" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>sendCommand ioredis/built/Redis.js:338 [ioredis] — total 2.6%, self 0.2%</title><rect x="67.0" y="1280" width="45.7" height="16" fill="#ff9da7" rx="1"/><text x="69.0" y="1292">sendC…</text></g>
+<g><title>get ioredis/built/utils/debug.js:75 [ioredis] — total 0.0%, self 0.0%</title><rect x="67.1" y="1263" width="0.3" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>setTimeout ioredis/built/Command.js:191 [ioredis] — total 0.2%, self 0.0%</title><rect x="67.9" y="1263" width="2.8" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>setTimeout node:timers:123 [Node.js core (node:*)] — total 0.2%, self 0.0%</title><rect x="67.9" y="1246" width="2.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>insert node:internal/timers:426 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="67.9" y="1229" width="2.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>getLibuvNow [V8 / native (program)] — total 0.0%, self 0.0%</title><rect x="67.9" y="1212" width="0.2" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>toWritable ioredis/built/Command.js:111 [ioredis] — total 0.1%, self 0.0%</title><rect x="71.0" y="1263" width="0.8" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>byteLength node:buffer:854 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="71.0" y="1246" width="0.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) [V8 / native (program)] — total 0.0%, self 0.0%</title><rect x="71.0" y="1229" width="0.4" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>traceCommand ioredis/built/tracing.js:71 [ioredis] — total 0.0%, self 0.0%</title><rect x="72.1" y="1263" width="0.2" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>shouldTrace ioredis/built/tracing.js:67 [ioredis] — total 0.0%, self 0.0%</title><rect x="72.1" y="1246" width="0.2" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>get hasSubscribers node:diagnostics_channel:314 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="72.1" y="1229" width="0.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Writable.write node:internal/streams/writable:506 [Node.js core (node:*)] — total 2.0%, self 0.0%</title><rect x="72.7" y="1263" width="36.5" height="16" fill="#76b7b2" rx="1"/><text x="74.7" y="1275">Writ…</text></g>
+<g><title>_write node:internal/streams/writable:452 [Node.js core (node:*)] — total 2.0%, self 0.1%</title><rect x="72.7" y="1246" width="36.3" height="16" fill="#76b7b2" rx="1"/><text x="74.7" y="1258">_wri…</text></g>
+<g><title>writeOrBuffer node:internal/streams/writable:550 [Node.js core (node:*)] — total 2.0%, self 0.0%</title><rect x="72.7" y="1229" width="35.2" height="16" fill="#76b7b2" rx="1"/><text x="74.7" y="1241">writ…</text></g>
+<g><title>Socket._write node:net:1335 [Node.js core (node:*)] — total 2.0%, self 0.0%</title><rect x="72.7" y="1212" width="35.2" height="16" fill="#76b7b2" rx="1"/><text x="74.7" y="1224">Sock…</text></g>
+<g><title>Socket._writeGeneric node:net:1293 [Node.js core (node:*)] — total 2.0%, self 0.0%</title><rect x="72.7" y="1195" width="35.2" height="16" fill="#76b7b2" rx="1"/><text x="74.7" y="1207">Sock…</text></g>
+<g><title>writeGeneric node:internal/stream_base_commons:93 [Node.js core (node:*)] — total 2.0%, self 0.0%</title><rect x="73.0" y="1178" width="34.8" height="16" fill="#76b7b2" rx="1"/><text x="75.0" y="1190">writ…</text></g>
+<g><title>writeUtf8String [V8 / native (program)] — total 1.9%, self 1.9%</title><rect x="73.3" y="1161" width="33.8" height="16" fill="#bab0ac" rx="1"/><text x="75.3" y="1173">wri…</text></g>
+<g><title>search rooms/rooms.controller.js:33 [app: rooms/rooms.controller] — total 4.9%, self 0.0%</title><rect x="121.0" y="1382" width="87.1" height="16" fill="#f28e2b" rx="1"/><text x="123.0" y="1394">search rooms…</text></g>
+<g><title>searchCached rooms/rooms.service.js:64 [app: rooms/rooms.service] — total 4.8%, self 0.1%</title><rect x="121.0" y="1365" width="86.3" height="16" fill="#f28e2b" rx="1"/><text x="123.0" y="1377">searchCached…</text></g>
+<g><title>getVersion cache/cache.service.js:96 [app: cache/cache.service] — total 4.8%, self 0.1%</title><rect x="121.0" y="1348" width="85.3" height="16" fill="#f28e2b" rx="1"/><text x="123.0" y="1360">getVersion c…</text></g>
+<g><title>(anonymous) ioredis/built/utils/Commander.js:74 [ioredis] — total 4.6%, self 0.4%</title><rect x="121.0" y="1331" width="83.2" height="16" fill="#ff9da7" rx="1"/><text x="123.0" y="1343">(anonymous)…</text></g>
+<g><title>Command ioredis/built/Command.js:37 [ioredis] — total 0.2%, self 0.2%</title><rect x="121.0" y="1314" width="3.2" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>initPromise ioredis/built/Command.js:275 [ioredis] — total 0.0%, self 0.0%</title><rect x="121.0" y="1297" width="0.2" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>(anonymous) ioredis/built/Command.js:276 [ioredis] — total 0.0%, self 0.0%</title><rect x="121.0" y="1280" width="0.2" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>sendCommand ioredis/built/Redis.js:338 [ioredis] — total 4.0%, self 0.3%</title><rect x="124.5" y="1314" width="71.9" height="16" fill="#ff9da7" rx="1"/><text x="126.5" y="1326">sendComma…</text></g>
+<g><title>checkFlag ioredis/built/Command.js:76 [ioredis] — total 0.0%, self 0.0%</title><rect x="124.5" y="1297" width="0.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>get node:internal/streams/writable:1012 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="124.9" y="1297" width="0.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>get ioredis/built/utils/debug.js:75 [ioredis] — total 0.0%, self 0.0%</title><rect x="125.4" y="1297" width="0.5" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>get debug/src/common.js:125 [ioredis] — total 0.0%, self 0.0%</title><rect x="125.4" y="1280" width="0.3" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>getBlockingTimeoutInMs ioredis/built/Redis.js:453 [ioredis] — total 0.0%, self 0.0%</title><rect x="126.2" y="1297" width="0.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>checkFlag ioredis/built/Command.js:76 [ioredis] — total 0.0%, self 0.0%</title><rect x="126.2" y="1280" width="0.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>setTimeout ioredis/built/Command.js:191 [ioredis] — total 0.2%, self 0.0%</title><rect x="126.7" y="1297" width="3.2" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>setTimeout node:timers:123 [Node.js core (node:*)] — total 0.2%, self 0.0%</title><rect x="126.7" y="1280" width="3.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>insert node:internal/timers:426 [Node.js core (node:*)] — total 0.2%, self 0.1%</title><rect x="126.7" y="1263" width="2.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>toWritable ioredis/built/Command.js:111 [ioredis] — total 0.1%, self 0.1%</title><rect x="130.2" y="1297" width="1.4" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>byteLength node:buffer:854 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="130.2" y="1280" width="0.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) [V8 / native (program)] — total 0.0%, self 0.0%</title><rect x="130.2" y="1263" width="0.4" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>Writable.write node:internal/streams/writable:506 [Node.js core (node:*)] — total 3.3%, self 0.0%</title><rect x="132.0" y="1297" width="59.2" height="16" fill="#76b7b2" rx="1"/><text x="134.0" y="1309">Writabl…</text></g>
+<g><title>_write node:internal/streams/writable:452 [Node.js core (node:*)] — total 3.3%, self 0.1%</title><rect x="132.0" y="1280" width="59.2" height="16" fill="#76b7b2" rx="1"/><text x="134.0" y="1292">_write …</text></g>
+<g><title>writeOrBuffer node:internal/streams/writable:550 [Node.js core (node:*)] — total 3.3%, self 0.0%</title><rect x="132.0" y="1263" width="58.3" height="16" fill="#76b7b2" rx="1"/><text x="134.0" y="1275">writeOr…</text></g>
+<g><title>Socket._write node:net:1335 [Node.js core (node:*)] — total 3.3%, self 0.0%</title><rect x="132.0" y="1246" width="58.3" height="16" fill="#76b7b2" rx="1"/><text x="134.0" y="1258">Socket.…</text></g>
+<g><title>Socket._writeGeneric node:net:1293 [Node.js core (node:*)] — total 3.3%, self 0.0%</title><rect x="132.0" y="1229" width="58.3" height="16" fill="#76b7b2" rx="1"/><text x="134.0" y="1241">Socket.…</text></g>
+<g><title>_unrefTimer node:net:800 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="132.0" y="1212" width="0.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>writeGeneric node:internal/stream_base_commons:93 [Node.js core (node:*)] — total 3.2%, self 0.0%</title><rect x="132.9" y="1212" width="57.3" height="16" fill="#76b7b2" rx="1"/><text x="134.9" y="1224">writeGe…</text></g>
+<g><title>writeUtf8String [V8 / native (program)] — total 3.2%, self 3.2%</title><rect x="133.1" y="1195" width="56.5" height="16" fill="#bab0ac" rx="1"/><text x="135.1" y="1207">writeUt…</text></g>
+<g><title>get isReady cache/cache.service.js:43 [app: cache/cache.service] — total 0.0%, self 0.0%</title><rect x="204.4" y="1331" width="0.1" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/observable/innerFrom.js:118 [rxjs] — total 2.9%, self 0.0%</title><rect x="212.1" y="1399" width="51.6" height="16" fill="#a0cbe8" rx="1"/><text x="214.1" y="1411">(anony…</text></g>
+<g><title>Subscriber.complete rxjs/dist/cjs/internal/Subscriber.js:63 [rxjs] — total 0.2%, self 0.0%</title><rect x="212.1" y="1382" width="3.3" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>OperatorSubscriber._this._complete rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:54 [rxjs] — total 0.2%, self 0.0%</title><rect x="212.1" y="1365" width="3.3" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>OperatorSubscriber.unsubscribe rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:68 [rxjs] — total 0.2%, self 0.0%</title><rect x="212.2" y="1348" width="3.0" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscriber.unsubscribe rxjs/dist/cjs/internal/Subscriber.js:72 [rxjs] — total 0.2%, self 0.0%</title><rect x="212.2" y="1331" width="3.0" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscription.unsubscribe rxjs/dist/cjs/internal/Subscription.js:46 [rxjs] — total 0.2%, self 0.0%</title><rect x="212.2" y="1314" width="2.9" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscription.remove rxjs/dist/cjs/internal/Subscription.js:149 [rxjs] — total 0.2%, self 0.0%</title><rect x="212.2" y="1297" width="2.8" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>arrRemove rxjs/dist/cjs/internal/util/arrRemove.js:4 [rxjs] — total 0.2%, self 0.2%</title><rect x="212.2" y="1280" width="2.8" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscriber.next rxjs/dist/cjs/internal/Subscriber.js:46 [rxjs] — total 2.6%, self 0.0%</title><rect x="215.7" y="1382" width="47.2" height="16" fill="#a0cbe8" rx="1"/><text x="217.7" y="1394">Subscr…</text></g>
+<g><title>OperatorSubscriber._this._next rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:31 [rxjs] — total 2.6%, self 0.0%</title><rect x="215.7" y="1365" width="46.4" height="16" fill="#a0cbe8" rx="1"/><text x="217.7" y="1377">Opera…</text></g>
+<g><title>outerNext rxjs/dist/cjs/internal/operators/mergeInternals.js:17 [rxjs] — total 2.6%, self 0.1%</title><rect x="215.7" y="1348" width="46.2" height="16" fill="#a0cbe8" rx="1"/><text x="217.7" y="1360">outer…</text></g>
+<g><title>doInnerSub rxjs/dist/cjs/internal/operators/mergeInternals.js:18 [rxjs] — total 2.5%, self 0.0%</title><rect x="215.7" y="1331" width="44.3" height="16" fill="#a0cbe8" rx="1"/><text x="217.7" y="1343">doInn…</text></g>
+<g><title>Observable.subscribe rxjs/dist/cjs/internal/Observable.js:23 [rxjs] — total 2.4%, self 0.0%</title><rect x="216.0" y="1314" width="43.7" height="16" fill="#a0cbe8" rx="1"/><text x="218.0" y="1326">Obser…</text></g>
+<g><title>errorContext rxjs/dist/cjs/internal/util/errorContext.js:6 [rxjs] — total 2.4%, self 0.0%</title><rect x="216.0" y="1297" width="43.4" height="16" fill="#a0cbe8" rx="1"/><text x="218.0" y="1309">error…</text></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/Observable.js:26 [rxjs] — total 2.4%, self 0.0%</title><rect x="216.0" y="1280" width="43.1" height="16" fill="#a0cbe8" rx="1"/><text x="218.0" y="1292">(anon…</text></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/util/lift.js:12 [rxjs] — total 1.0%, self 0.0%</title><rect x="216.0" y="1263" width="16.9" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/operators/mergeMap.js:17 [rxjs] — total 1.0%, self 0.0%</title><rect x="216.0" y="1246" width="16.8" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>mergeInternals rxjs/dist/cjs/internal/operators/mergeInternals.js:7 [rxjs] — total 0.9%, self 0.0%</title><rect x="216.0" y="1229" width="16.7" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>createOperatorSubscriber rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:20 [rxjs] — total 0.0%, self 0.0%</title><rect x="216.0" y="1212" width="0.4" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Observable.subscribe rxjs/dist/cjs/internal/Observable.js:23 [rxjs] — total 0.9%, self 0.0%</title><rect x="216.7" y="1212" width="16.0" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>errorContext rxjs/dist/cjs/internal/util/errorContext.js:6 [rxjs] — total 0.9%, self 0.0%</title><rect x="216.7" y="1195" width="16.0" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/Observable.js:26 [rxjs] — total 0.9%, self 0.0%</title><rect x="216.7" y="1178" width="16.0" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Observable._trySubscribe rxjs/dist/cjs/internal/Observable.js:39 [rxjs] — total 0.9%, self 0.0%</title><rect x="216.7" y="1161" width="16.0" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/observable/defer.js:7 [rxjs] — total 0.9%, self 0.1%</title><rect x="216.7" y="1144" width="15.6" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>bound node:async_hooks:256 [Node.js core (node:*)] — total 0.7%, self 0.1%</title><rect x="216.7" y="1127" width="13.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>runInAsyncScope node:async_hooks:220 [Node.js core (node:*)] — total 0.6%, self 0.1%</title><rect x="216.7" y="1110" width="10.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) @nestjs/core/interceptors/interceptors-consumer.js:21 [@nestjs/core] — total 0.5%, self 0.1%</title><rect x="216.7" y="1093" width="9.5" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>nextFn @nestjs/core/interceptors/interceptors-consumer.js:16 [@nestjs/core] — total 0.5%, self 0.0%</title><rect x="216.7" y="1076" width="8.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>bind node:async_hooks:287 [Node.js core (node:*)] — total 0.4%, self 0.0%</title><rect x="216.7" y="1059" width="7.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>bind node:async_hooks:251 [Node.js core (node:*)] — total 0.4%, self 0.3%</title><rect x="216.9" y="1042" width="6.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>set Navigator [V8 / native (program)] — total 0.0%, self 0.0%</title><rect x="217.1" y="1025" width="0.4" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>Observable.subscribe rxjs/dist/cjs/internal/Observable.js:23 [rxjs] — total 0.0%, self 0.0%</title><rect x="230.2" y="1127" width="0.1" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Observable._trySubscribe rxjs/dist/cjs/internal/Observable.js:39 [rxjs] — total 1.4%, self 0.0%</title><rect x="233.3" y="1263" width="25.3" height="16" fill="#a0cbe8" rx="1"/><text x="235.3" y="1275">Ob…</text></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/observable/defer.js:7 [rxjs] — total 1.4%, self 0.0%</title><rect x="233.3" y="1246" width="25.2" height="16" fill="#a0cbe8" rx="1"/><text x="235.3" y="1258">(a…</text></g>
+<g><title>bound node:async_hooks:256 [Node.js core (node:*)] — total 1.3%, self 0.0%</title><rect x="233.3" y="1229" width="22.6" height="16" fill="#76b7b2" rx="1"/><text x="235.3" y="1241">bo…</text></g>
+<g><title>runInAsyncScope node:async_hooks:220 [Node.js core (node:*)] — total 1.2%, self 0.0%</title><rect x="233.5" y="1212" width="21.7" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) @nestjs/core/interceptors/interceptors-consumer.js:18 [@nestjs/core] — total 1.2%, self 0.1%</title><rect x="233.5" y="1195" width="21.0" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>transformDeferred @nestjs/core/interceptors/interceptors-consumer.js:30 [@nestjs/core] — total 1.1%, self 0.3%</title><rect x="233.5" y="1178" width="20.0" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>(anonymous) @nestjs/core/router/router-execution-context.js:36 [@nestjs/core] — total 0.8%, self 0.0%</title><rect x="233.5" y="1161" width="14.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>pipesFn @nestjs/core/router/router-execution-context.js:143 [@nestjs/core] — total 0.8%, self 0.3%</title><rect x="233.5" y="1144" width="13.5" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>resolveParamValue @nestjs/core/router/router-execution-context.js:144 [@nestjs/core] — total 0.5%, self 0.2%</title><rect x="233.5" y="1127" width="8.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>extractValue @nestjs/core/router/router-execution-context.js:110 [@nestjs/core] — total 0.0%, self 0.0%</title><rect x="233.5" y="1110" width="0.6" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>getParamValue @nestjs/core/router/router-execution-context.js:118 [@nestjs/core] — total 0.2%, self 0.0%</title><rect x="234.4" y="1110" width="3.0" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>apply @nestjs/core/pipes/pipes-consumer.js:9 [@nestjs/core] — total 0.2%, self 0.0%</title><rect x="234.4" y="1093" width="2.5" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>applyPipes @nestjs/core/pipes/pipes-consumer.js:13 [@nestjs/core] — total 0.1%, self 0.1%</title><rect x="234.4" y="1076" width="2.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>(anonymous) @nestjs/core/pipes/pipes-consumer.js:14 [@nestjs/core] — total 0.0%, self 0.0%</title><rect x="234.4" y="1059" width="0.2" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>Observable.subscribe rxjs/dist/cjs/internal/Observable.js:23 [rxjs] — total 0.1%, self 0.0%</title><rect x="256.1" y="1229" width="2.1" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>errorContext rxjs/dist/cjs/internal/util/errorContext.js:6 [rxjs] — total 0.1%, self 0.0%</title><rect x="256.1" y="1212" width="2.0" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/Observable.js:26 [rxjs] — total 0.1%, self 0.0%</title><rect x="256.1" y="1195" width="1.7" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/util/lift.js:12 [rxjs] — total 0.1%, self 0.0%</title><rect x="256.1" y="1178" width="1.6" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/operators/switchMap.js:8 [rxjs] — total 0.1%, self 0.0%</title><rect x="256.1" y="1161" width="0.9" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Observable.subscribe rxjs/dist/cjs/internal/Observable.js:23 [rxjs] — total 0.0%, self 0.0%</title><rect x="256.3" y="1144" width="0.3" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) @nestjs/core/pipes/pipes-consumer.js:14 [@nestjs/core] — total 5.3%, self 0.1%</title><rect x="264.0" y="1399" width="94.3" height="16" fill="#ff9da7" rx="1"/><text x="266.0" y="1411">(anonymous) @…</text></g>
+<g><title>transform @nestjs/common/pipes/validation.pipe.js:45 [@nestjs/common] — total 5.1%, self 0.1%</title><rect x="264.0" y="1382" width="92.1" height="16" fill="#59a14f" rx="1"/><text x="266.0" y="1394">transform @ne…</text></g>
+<g><title>isPrimitive @nestjs/common/pipes/validation.pipe.js:170 [@nestjs/common] — total 0.0%, self 0.0%</title><rect x="264.0" y="1365" width="0.2" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>plainToClass class-transformer/cjs/index.js:33 [class-transformer] — total 1.0%, self 0.0%</title><rect x="264.5" y="1365" width="18.0" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>plainToInstance class-transformer/cjs/ClassTransformer.js:22 [class-transformer] — total 1.0%, self 0.1%</title><rect x="264.5" y="1348" width="17.3" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>transform class-transformer/cjs/TransformOperationExecutor.js:29 [class-transformer] — total 0.9%, self 0.3%</title><rect x="264.6" y="1331" width="15.1" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>applyCustomTransformations class-transformer/cjs/TransformOperationExecutor.js:334 [class-transformer] — total 0.1%, self 0.0%</title><rect x="264.6" y="1314" width="0.6" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>findTransformMetadatas class-transformer/cjs/MetadataStorage.js:52 [class-transformer] — total 0.1%, self 0.0%</title><rect x="264.6" y="1297" width="0.6" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>findMetadatas class-transformer/cjs/MetadataStorage.js:177 [class-transformer] — total 0.1%, self 0.0%</title><rect x="264.6" y="1280" width="0.6" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>findTypeMetadata class-transformer/cjs/MetadataStorage.js:79 [class-transformer] — total 0.1%, self 0.0%</title><rect x="265.6" y="1314" width="1.6" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>findMetadata class-transformer/cjs/MetadataStorage.js:158 [class-transformer] — total 0.1%, self 0.1%</title><rect x="265.6" y="1297" width="1.6" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>getKeys class-transformer/cjs/TransformOperationExecutor.js:372 [class-transformer] — total 0.3%, self 0.1%</title><rect x="267.7" y="1314" width="5.6" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>(anonymous) class-transformer/cjs/TransformOperationExecutor.js:460 [class-transformer] — total 0.0%, self 0.0%</title><rect x="267.7" y="1297" width="0.2" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>(anonymous) class-transformer/cjs/TransformOperationExecutor.js:444 [class-transformer] — total 0.1%, self 0.1%</title><rect x="268.2" y="1297" width="1.0" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>getExposedProperties class-transformer/cjs/MetadataStorage.js:97 [class-transformer] — total 0.1%, self 0.0%</title><rect x="269.7" y="1297" width="1.4" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>getExposedMetadatas class-transformer/cjs/MetadataStorage.js:91 [class-transformer] — total 0.1%, self 0.0%</title><rect x="269.7" y="1280" width="0.7" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>getMetadata class-transformer/cjs/MetadataStorage.js:142 [class-transformer] — total 0.1%, self 0.0%</title><rect x="269.7" y="1263" width="0.7" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>stripProtoKeys @nestjs/common/pipes/validation.pipe.js:153 [@nestjs/common] — total 0.1%, self 0.1%</title><rect x="282.7" y="1365" width="1.4" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>stripProtoKeys @nestjs/common/pipes/validation.pipe.js:153 [@nestjs/common] — total 0.0%, self 0.0%</title><rect x="282.7" y="1348" width="0.1" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>toValidate @nestjs/common/pipes/validation.pipe.js:104 [@nestjs/common] — total 0.1%, self 0.1%</title><rect x="284.6" y="1365" width="1.5" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>validate @nestjs/common/pipes/validation.pipe.js:173 [@nestjs/common] — total 3.8%, self 0.0%</title><rect x="286.4" y="1365" width="67.6" height="16" fill="#59a14f" rx="1"/><text x="288.4" y="1377">validate …</text></g>
+<g><title>validate class-validator/cjs/index.js:39 [class-validator] — total 3.8%, self 0.0%</title><rect x="286.4" y="1348" width="67.3" height="16" fill="#ff9da7" rx="1"/><text x="288.4" y="1360">validate …</text></g>
+<g><title>getFromContainer class-validator/cjs/container.js:34 [class-validator] — total 0.1%, self 0.0%</title><rect x="286.4" y="1331" width="1.8" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>get class-validator/cjs/container.js:12 [class-validator] — total 0.1%, self 0.1%</title><rect x="286.4" y="1314" width="1.7" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>validate class-validator/cjs/validation/Validator.js:12 [class-validator] — total 3.6%, self 0.0%</title><rect x="288.4" y="1331" width="65.2" height="16" fill="#ff9da7" rx="1"/><text x="290.4" y="1343">validate…</text></g>
+<g><title>coreValidate class-validator/cjs/validation/Validator.js:43 [class-validator] — total 3.6%, self 0.1%</title><rect x="288.4" y="1314" width="65.2" height="16" fill="#ff9da7" rx="1"/><text x="290.4" y="1326">coreVali…</text></g>
+<g><title>execute class-validator/cjs/validation/ValidationExecutor.js:32 [class-validator] — total 3.4%, self 0.2%</title><rect x="288.4" y="1297" width="61.7" height="16" fill="#ff9da7" rx="1"/><text x="290.4" y="1309">execute …</text></g>
+<g><title>(anonymous) class-validator/cjs/validation/ValidationExecutor.js:69 [class-validator] — total 2.0%, self 0.4%</title><rect x="288.4" y="1280" width="35.8" height="16" fill="#ff9da7" rx="1"/><text x="290.4" y="1292">(ano…</text></g>
+<g><title>(anonymous) class-validator/cjs/validation/ValidationExecutor.js:71 [class-validator] — total 0.0%, self 0.0%</title><rect x="288.4" y="1263" width="0.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>(anonymous) class-validator/cjs/validation/ValidationExecutor.js:72 [class-validator] — total 0.0%, self 0.0%</title><rect x="288.9" y="1263" width="0.3" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>performValidations class-validator/cjs/validation/ValidationExecutor.js:126 [class-validator] — total 1.6%, self 0.1%</title><rect x="289.8" y="1263" width="27.7" height="16" fill="#ff9da7" rx="1"/><text x="291.8" y="1275">pe…</text></g>
+<g><title>conditionalValidations class-validator/cjs/validation/ValidationExecutor.js:172 [class-validator] — total 0.1%, self 0.1%</title><rect x="290.0" y="1246" width="1.8" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>(anonymous) class-validator/cjs/validation/ValidationExecutor.js:174 [class-validator] — total 0.0%, self 0.0%</title><rect x="290.0" y="1229" width="0.4" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>customValidations class-validator/cjs/validation/ValidationExecutor.js:177 [class-validator] — total 1.3%, self 0.0%</title><rect x="292.1" y="1246" width="22.7" height="16" fill="#ff9da7" rx="1"/><text x="294.1" y="1258">cu…</text></g>
+<g><title>(anonymous) class-validator/cjs/validation/ValidationExecutor.js:178 [class-validator] — total 1.3%, self 0.3%</title><rect x="292.1" y="1229" width="22.2" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>(anonymous) class-validator/cjs/validation/ValidationExecutor.js:194 [class-validator] — total 0.8%, self 0.3%</title><rect x="292.1" y="1212" width="15.0" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>getValidationArguments class-validator/cjs/validation/ValidationExecutor.js:179 [class-validator] — total 0.1%, self 0.1%</title><rect x="292.6" y="1195" width="0.6" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>validate class-validator/cjs/register-decorator.js:24 [class-validator] — total 0.4%, self 0.1%</title><rect x="293.6" y="1195" width="7.8" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>validate class-validator/cjs/decorator/number/Min.js:21 [class-validator] — total 0.0%, self 0.0%</title><rect x="293.6" y="1178" width="0.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>validate class-validator/cjs/decorator/string/IsDateString.js:22 [class-validator] — total 0.3%, self 0.1%</title><rect x="294.0" y="1178" width="5.5" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>isDateString class-validator/cjs/decorator/string/IsDateString.js:10 [class-validator] — total 0.3%, self 0.0%</title><rect x="294.0" y="1161" width="4.2" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>isISO8601 class-validator/cjs/decorator/string/IsISO8601.js:15 [class-validator] — total 0.3%, self 0.0%</title><rect x="294.0" y="1144" width="4.2" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>isISO8601 validator/lib/isISO8601.js:42 [validator] — total 0.3%, self 0.2%</title><rect x="294.0" y="1127" width="4.2" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>getTargetValidatorConstraints class-validator/cjs/metadata/MetadataStorage.js:139 [class-validator] — total 0.1%, self 0.1%</title><rect x="307.4" y="1212" width="1.5" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>get hasValidationMetaData class-validator/cjs/metadata/MetadataStorage.js:17 [class-validator] — total 0.0%, self 0.0%</title><rect x="324.5" y="1280" width="0.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>getTargetValidationMetadatas class-validator/cjs/metadata/MetadataStorage.js:69 [class-validator] — total 1.1%, self 1.1%</title><rect x="324.9" y="1280" width="18.7" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>groupByPropertyName class-validator/cjs/metadata/MetadataStorage.js:57 [class-validator] — total 0.1%, self 0.0%</title><rect x="343.9" y="1280" width="1.2" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>(anonymous) class-validator/cjs/metadata/MetadataStorage.js:59 [class-validator] — total 0.1%, self 0.1%</title><rect x="343.9" y="1263" width="1.2" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>whitelist class-validator/cjs/validation/ValidationExecutor.js:84 [class-validator] — total 0.0%, self 0.0%</title><rect x="345.4" y="1280" width="0.4" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>ValidationExecutor class-validator/cjs/validation/ValidationExecutor.js:16 [class-validator] — total 0.0%, self 0.0%</title><rect x="350.5" y="1297" width="0.5" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>getMetadataStorage class-validator/cjs/metadata/MetadataStorage.js:148 [class-validator] — total 0.0%, self 0.0%</title><rect x="350.5" y="1280" width="0.5" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>(anonymous) node:net:360 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="358.6" y="1399" width="0.7" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>emit node:events:489 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="358.6" y="1382" width="0.7" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>socketOnClose node:_http_server:911 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="358.6" y="1365" width="0.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>freeParser node:_http_common:188 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="358.6" y="1348" width="0.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) class-validator/cjs/validation/Validator.js:50 [class-validator] — total 0.0%, self 0.0%</title><rect x="359.7" y="1399" width="0.6" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>stripEmptyErrors class-validator/cjs/validation/ValidationExecutor.js:107 [class-validator] — total 0.0%, self 0.0%</title><rect x="359.7" y="1382" width="0.4" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>(anonymous) @prisma/client/runtime/library.js:111 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="360.7" y="1399" width="0.4" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>isEnabled @prisma/client/runtime/library.js:121 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="360.7" y="1382" width="0.3" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>getGlobalTracingHelper @prisma/client/runtime/library.js:121 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="360.7" y="1365" width="0.2" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>(garbage collector) [GC (garbage collector)] — total 9.7%, self 9.7%</title><rect x="361.5" y="1399" width="174.4" height="16" fill="#e15759" rx="1"/><text x="363.5" y="1411">(garbage collector)</text></g>
+<g><title>(program) [V8 / native (program)] — total 4.8%, self 4.8%</title><rect x="536.2" y="1399" width="85.6" height="16" fill="#bab0ac" rx="1"/><text x="538.2" y="1411">(program)</text></g>
+<g><title>getOrSetJson cache/cache.service.js:67 [app: cache/cache.service] — total 0.3%, self 0.0%</title><rect x="622.3" y="1399" width="4.8" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>(anonymous) ioredis/built/utils/Commander.js:74 [ioredis] — total 0.2%, self 0.0%</title><rect x="622.3" y="1382" width="2.4" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>sendCommand ioredis/built/Redis.js:338 [ioredis] — total 0.1%, self 0.0%</title><rect x="622.5" y="1365" width="2.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>Writable.write node:internal/streams/writable:506 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="622.8" y="1348" width="1.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_write node:internal/streams/writable:452 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="622.8" y="1331" width="1.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>writeOrBuffer node:internal/streams/writable:550 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="622.8" y="1314" width="1.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Socket._write node:net:1335 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="622.8" y="1297" width="1.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Socket._writeGeneric node:net:1293 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="622.8" y="1280" width="1.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>writeGeneric node:internal/stream_base_commons:93 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="622.8" y="1263" width="1.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>writeUtf8String [V8 / native (program)] — total 0.1%, self 0.1%</title><rect x="622.8" y="1246" width="1.4" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>toJson cache/cache.service.js:15 [app: cache/cache.service] — total 0.1%, self 0.1%</title><rect x="625.0" y="1382" width="2.1" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>observerCallback node:internal/perf/observe:533 [Node.js core (node:*)] — total 0.9%, self 0.2%</title><rect x="627.4" y="1399" width="16.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>createPerformanceNodeEntry node:internal/perf/performance_entry:125 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="627.4" y="1382" width="0.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>PerformanceNodeEntry node:internal/perf/performance_entry:107 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="627.4" y="1365" width="0.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>deprecate node:internal/util:177 [Node.js core (node:*)] — total 0.5%, self 0.5%</title><rect x="628.1" y="1382" width="9.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>set Navigator [V8 / native (program)] — total 0.0%, self 0.0%</title><rect x="628.1" y="1365" width="0.4" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>enqueue node:internal/perf/observe:394 [Node.js core (node:*)] — total 0.2%, self 0.0%</title><rect x="637.9" y="1382" width="3.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) node:internal/perf/observe:345 [Node.js core (node:*)] — total 0.2%, self 0.1%</title><rect x="637.9" y="1365" width="3.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>queuePending node:internal/perf/observe:124 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="638.1" y="1348" width="1.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>setImmediate node:timers:215 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="638.1" y="1331" width="1.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Immediate node:internal/timers:747 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="638.1" y="1314" width="0.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>ref node:internal/timers:763 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="638.2" y="1297" width="0.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>toggleImmediateRef [V8 / native (program)] — total 0.1%, self 0.1%</title><rect x="638.2" y="1280" width="0.7" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>onconnection node:net:2757 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="644.3" y="1399" width="1.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>emit node:events:489 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="644.3" y="1382" width="0.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>connectionListener node:_http_server:766 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="644.3" y="1365" width="0.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>defaultTriggerAsyncIdScope node:internal/async_hooks:464 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="644.3" y="1348" width="0.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>connectionListenerInternal node:_http_server:772 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="644.3" y="1331" width="0.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Socket node:net:611 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="645.2" y="1382" width="0.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>onParserExecute node:_http_server:963 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="646.1" y="1399" width="1.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_unrefTimer node:net:800 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="646.1" y="1382" width="0.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>onStreamRead node:internal/stream_base_commons:171 [Node.js core (node:*)] — total 1.0%, self 0.4%</title><rect x="647.5" y="1399" width="18.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>FastBuffer node:internal/buffer:960 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="647.9" y="1382" width="1.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Readable.push node:internal/streams/readable:395 [Node.js core (node:*)] — total 0.5%, self 0.1%</title><rect x="649.5" y="1382" width="8.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>readableAddChunkPushByteMode node:internal/streams/readable:471 [Node.js core (node:*)] — total 0.4%, self 0.1%</title><rect x="649.5" y="1365" width="6.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>addChunk node:internal/streams/readable:558 [Node.js core (node:*)] — total 0.3%, self 0.0%</title><rect x="649.5" y="1348" width="4.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>emitReadable node:internal/streams/readable:840 [Node.js core (node:*)] — total 0.2%, self 0.0%</title><rect x="649.5" y="1331" width="3.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>nextTick node:internal/process/task_queues:113 [Node.js core (node:*)] — total 0.2%, self 0.2%</title><rect x="649.5" y="1314" width="2.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>canPushMore node:internal/streams/readable:550 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="654.2" y="1348" width="0.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>parserOnHeadersComplete node:_http_common:77 [Node.js core (node:*)] — total 18.2%, self 0.5%</title><rect x="665.9" y="1399" width="328.0" height="16" fill="#76b7b2" rx="1"/><text x="667.9" y="1411">parserOnHeadersComplete node:_http_common:77</text></g>
+<g><title>IncomingMessage node:_http_incoming:58 [Node.js core (node:*)] — total 0.5%, self 0.1%</title><rect x="666.0" y="1382" width="8.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Readable node:internal/streams/readable:328 [Node.js core (node:*)] — total 0.3%, self 0.2%</title><rect x="666.2" y="1365" width="5.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Stream node:internal/streams/legacy:11 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="666.2" y="1348" width="2.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>EventEmitter node:events:209 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="666.2" y="1331" width="2.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) node:events:332 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="666.2" y="1314" width="1.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>set node:internal/streams/readable:141 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="672.3" y="1365" width="0.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>parserOnIncoming node:_http_server:1167 [Node.js core (node:*)] — total 17.2%, self 0.5%</title><rect x="674.4" y="1382" width="310.1" height="16" fill="#76b7b2" rx="1"/><text x="676.4" y="1394">parserOnIncoming node:_http_server:1167</text></g>
+<g><title>addListener node:events:615 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="674.4" y="1365" width="2.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_addListener node:events:545 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="674.4" y="1348" width="0.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>assignSocket node:_http_server:296 [Node.js core (node:*)] — total 0.3%, self 0.1%</title><rect x="677.1" y="1365" width="5.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>socketListenerWrap node:_http_server:1343 [Node.js core (node:*)] — total 0.2%, self 0.1%</title><rect x="677.8" y="1348" width="3.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Readable.on node:internal/streams/readable:1153 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="677.8" y="1331" width="1.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>addListener node:events:615 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="677.8" y="1314" width="1.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_addListener node:events:545 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="677.8" y="1297" width="1.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>emit node:events:489 [Node.js core (node:*)] — total 14.9%, self 0.0%</title><rect x="682.7" y="1365" width="268.3" height="16" fill="#76b7b2" rx="1"/><text x="684.7" y="1377">emit node:events:489</text></g>
+<g><title>app express/lib/express.js:38 [express] — total 14.9%, self 0.0%</title><rect x="682.7" y="1348" width="267.4" height="16" fill="#edc948" rx="1"/><text x="684.7" y="1360">app express/lib/express.js:38</text></g>
+<g><title>handle express/lib/application.js:165 [express] — total 14.8%, self 0.1%</title><rect x="682.7" y="1331" width="266.9" height="16" fill="#edc948" rx="1"/><text x="684.7" y="1343">handle express/lib/application.js:165</text></g>
+<g><title>app.&lt;computed&gt; express/lib/application.js:490 [express] — total 0.1%, self 0.0%</title><rect x="682.7" y="1314" width="0.8" height="16" fill="#edc948" rx="1"/></g>
+<g><title>set express/lib/application.js:359 [express] — total 0.1%, self 0.1%</title><rect x="682.7" y="1297" width="0.6" height="16" fill="#edc948" rx="1"/></g>
+<g><title>handle express/lib/router/index.js:136 [express] — total 14.7%, self 0.2%</title><rect x="683.8" y="1314" width="263.9" height="16" fill="#edc948" rx="1"/><text x="685.8" y="1326">handle express/lib/router/index.js:136</text></g>
+<g><title>getProtohost express/lib/router/index.js:546 [express] — total 0.1%, self 0.1%</title><rect x="684.1" y="1297" width="0.6" height="16" fill="#edc948" rx="1"/></g>
+<g><title>next express/lib/router/index.js:177 [express] — total 14.4%, self 0.1%</title><rect x="685.0" y="1297" width="258.4" height="16" fill="#edc948" rx="1"/><text x="687.0" y="1309">next express/lib/router/index.js:177</text></g>
+<g><title>getPathname express/lib/router/index.js:537 [express] — total 0.1%, self 0.0%</title><rect x="685.0" y="1280" width="1.1" height="16" fill="#edc948" rx="1"/></g>
+<g><title>parseurl parseurl/index.js:35 [parseurl] — total 0.1%, self 0.0%</title><rect x="685.0" y="1263" width="1.1" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>fastparse parseurl/index.js:95 [parseurl] — total 0.1%, self 0.1%</title><rect x="685.0" y="1246" width="1.0" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>process_params express/lib/router/index.js:338 [express] — total 14.2%, self 0.0%</title><rect x="686.4" y="1280" width="254.9" height="16" fill="#edc948" rx="1"/><text x="688.4" y="1292">process_params express/lib/router/index…</text></g>
+<g><title>(anonymous) express/lib/router/index.js:280 [express] — total 14.2%, self 0.1%</title><rect x="686.4" y="1263" width="254.9" height="16" fill="#edc948" rx="1"/><text x="688.4" y="1275">(anonymous) express/lib/router/index.js…</text></g>
+<g><title>trim_prefix express/lib/router/index.js:293 [express] — total 14.0%, self 0.0%</title><rect x="686.4" y="1246" width="252.6" height="16" fill="#edc948" rx="1"/><text x="688.4" y="1258">trim_prefix express/lib/router/index.js…</text></g>
+<g><title>handle express/lib/router/layer.js:86 [express] — total 14.0%, self 0.0%</title><rect x="686.4" y="1229" width="252.3" height="16" fill="#edc948" rx="1"/><text x="688.4" y="1241">handle express/lib/router/layer.js:86</text></g>
+<g><title>query express/lib/middleware/query.js:39 [express] — total 14.0%, self 0.1%</title><rect x="686.4" y="1212" width="251.5" height="16" fill="#edc948" rx="1"/><text x="688.4" y="1224">query express/lib/middleware/query.js:…</text></g>
+<g><title>next express/lib/router/index.js:177 [express] — total 11.6%, self 0.0%</title><rect x="686.4" y="1195" width="208.1" height="16" fill="#edc948" rx="1"/><text x="688.4" y="1207">next express/lib/router/index.j…</text></g>
+<g><title>process_params express/lib/router/index.js:338 [express] — total 11.5%, self 0.0%</title><rect x="686.4" y="1178" width="207.3" height="16" fill="#edc948" rx="1"/><text x="688.4" y="1190">process_params express/lib/rout…</text></g>
+<g><title>(anonymous) express/lib/router/index.js:280 [express] — total 11.5%, self 0.0%</title><rect x="686.4" y="1161" width="207.3" height="16" fill="#edc948" rx="1"/><text x="688.4" y="1173">(anonymous) express/lib/router/…</text></g>
+<g><title>trim_prefix express/lib/router/index.js:293 [express] — total 11.5%, self 0.0%</title><rect x="686.4" y="1144" width="207.1" height="16" fill="#edc948" rx="1"/><text x="688.4" y="1156">trim_prefix express/lib/router/…</text></g>
+<g><title>handle express/lib/router/layer.js:86 [express] — total 11.5%, self 0.0%</title><rect x="686.4" y="1127" width="207.1" height="16" fill="#edc948" rx="1"/><text x="688.4" y="1139">handle express/lib/router/layer…</text></g>
+<g><title>expressInit express/lib/middleware/init.js:29 [express] — total 11.5%, self 1.6%</title><rect x="686.4" y="1110" width="206.3" height="16" fill="#edc948" rx="1"/><text x="688.4" y="1122">expressInit express/lib/middlew…</text></g>
+<g><title>enabled express/lib/application.js:438 [express] — total 0.0%, self 0.0%</title><rect x="686.4" y="1093" width="0.4" height="16" fill="#edc948" rx="1"/></g>
+<g><title>set express/lib/application.js:359 [express] — total 0.0%, self 0.0%</title><rect x="686.4" y="1076" width="0.4" height="16" fill="#edc948" rx="1"/></g>
+<g><title>next express/lib/router/index.js:177 [express] — total 9.6%, self 0.3%</title><rect x="687.1" y="1093" width="172.4" height="16" fill="#edc948" rx="1"/><text x="689.1" y="1105">next express/lib/router/in…</text></g>
+<g><title>matchLayer express/lib/router/index.js:583 [express] — total 0.3%, self 0.0%</title><rect x="687.1" y="1076" width="5.3" height="16" fill="#edc948" rx="1"/></g>
+<g><title>match express/lib/router/layer.js:110 [express] — total 0.3%, self 0.3%</title><rect x="687.1" y="1059" width="5.3" height="16" fill="#edc948" rx="1"/></g>
+<g><title>process_params express/lib/router/index.js:338 [express] — total 9.0%, self 0.0%</title><rect x="692.7" y="1076" width="161.6" height="16" fill="#edc948" rx="1"/><text x="694.7" y="1088">process_params express/l…</text></g>
+<g><title>(anonymous) express/lib/router/index.js:280 [express] — total 9.0%, self 0.0%</title><rect x="692.7" y="1059" width="161.6" height="16" fill="#edc948" rx="1"/><text x="694.7" y="1071">(anonymous) express/lib/…</text></g>
+<g><title>trim_prefix express/lib/router/index.js:293 [express] — total 9.0%, self 0.0%</title><rect x="692.7" y="1042" width="161.1" height="16" fill="#edc948" rx="1"/><text x="694.7" y="1054">trim_prefix express/lib/…</text></g>
+<g><title>handle express/lib/router/layer.js:86 [express] — total 8.9%, self 0.0%</title><rect x="692.7" y="1025" width="160.7" height="16" fill="#edc948" rx="1"/><text x="694.7" y="1037">handle express/lib/route…</text></g>
+<g><title>jsonParser body-parser/lib/types/json.js:101 [body-parser] — total 8.9%, self 0.0%</title><rect x="692.7" y="1008" width="159.8" height="16" fill="#4e79a7" rx="1"/><text x="694.7" y="1020">jsonParser body-parser/l…</text></g>
+<g><title>debug debug/src/debug.js:65 [debug] — total 0.0%, self 0.0%</title><rect x="692.7" y="991" width="0.6" height="16" fill="#b07aa1" rx="1"/></g>
+<g><title>hasbody type-is/index.js:92 [type-is] — total 0.1%, self 0.0%</title><rect x="693.6" y="991" width="0.6" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>next express/lib/router/index.js:177 [express] — total 8.8%, self 0.1%</title><rect x="694.5" y="991" width="157.4" height="16" fill="#edc948" rx="1"/><text x="696.5" y="1003">next express/lib/router…</text></g>
+<g><title>process_params express/lib/router/index.js:338 [express] — total 8.7%, self 0.0%</title><rect x="694.5" y="974" width="156.5" height="16" fill="#edc948" rx="1"/><text x="696.5" y="986">process_params express/…</text></g>
+<g><title>(anonymous) express/lib/router/index.js:280 [express] — total 8.7%, self 0.0%</title><rect x="694.5" y="957" width="156.5" height="16" fill="#edc948" rx="1"/><text x="696.5" y="969">(anonymous) express/lib…</text></g>
+<g><title>trim_prefix express/lib/router/index.js:293 [express] — total 8.7%, self 0.0%</title><rect x="694.5" y="940" width="156.3" height="16" fill="#edc948" rx="1"/><text x="696.5" y="952">trim_prefix express/lib…</text></g>
+<g><title>handle express/lib/router/layer.js:86 [express] — total 8.7%, self 0.0%</title><rect x="694.5" y="923" width="156.3" height="16" fill="#edc948" rx="1"/><text x="696.5" y="935">handle express/lib/rout…</text></g>
+<g><title>urlencodedParser body-parser/lib/types/urlencoded.js:79 [body-parser] — total 8.7%, self 0.1%</title><rect x="694.6" y="906" width="155.8" height="16" fill="#4e79a7" rx="1"/><text x="696.6" y="918">urlencodedParser body-p…</text></g>
+<g><title>debug debug/src/debug.js:65 [debug] — total 0.0%, self 0.0%</title><rect x="694.6" y="889" width="0.1" height="16" fill="#b07aa1" rx="1"/></g>
+<g><title>next express/lib/router/index.js:177 [express] — total 8.5%, self 0.1%</title><rect x="695.4" y="889" width="153.2" height="16" fill="#edc948" rx="1"/><text x="697.4" y="901">next express/lib/router…</text></g>
+<g><title>matchLayer express/lib/router/index.js:583 [express] — total 0.5%, self 0.0%</title><rect x="695.4" y="872" width="9.6" height="16" fill="#edc948" rx="1"/></g>
+<g><title>match express/lib/router/layer.js:110 [express] — total 0.5%, self 0.4%</title><rect x="695.4" y="855" width="9.6" height="16" fill="#edc948" rx="1"/></g>
+<g><title>decode_param express/lib/router/layer.js:166 [express] — total 0.2%, self 0.2%</title><rect x="695.4" y="838" width="3.2" height="16" fill="#edc948" rx="1"/></g>
+<g><title>process_params express/lib/router/index.js:338 [express] — total 7.9%, self 0.0%</title><rect x="705.2" y="872" width="142.4" height="16" fill="#edc948" rx="1"/><text x="707.2" y="884">process_params expres…</text></g>
+<g><title>param express/lib/router/index.js:359 [express] — total 7.9%, self 0.1%</title><rect x="705.2" y="855" width="142.4" height="16" fill="#edc948" rx="1"/><text x="707.2" y="867">param express/lib/rou…</text></g>
+<g><title>(anonymous) express/lib/router/index.js:280 [express] — total 0.0%, self 0.0%</title><rect x="705.2" y="838" width="0.4" height="16" fill="#edc948" rx="1"/></g>
+<g><title>param express/lib/router/index.js:359 [express] — total 7.8%, self 0.0%</title><rect x="705.9" y="838" width="139.7" height="16" fill="#edc948" rx="1"/><text x="707.9" y="850">param express/lib/ro…</text></g>
+<g><title>(anonymous) express/lib/router/index.js:280 [express] — total 7.8%, self 0.0%</title><rect x="705.9" y="821" width="139.6" height="16" fill="#edc948" rx="1"/><text x="707.9" y="833">(anonymous) express/…</text></g>
+<g><title>trim_prefix express/lib/router/index.js:293 [express] — total 7.7%, self 0.0%</title><rect x="705.9" y="804" width="139.0" height="16" fill="#edc948" rx="1"/><text x="707.9" y="816">trim_prefix express/…</text></g>
+<g><title>handle express/lib/router/layer.js:86 [express] — total 7.7%, self 0.1%</title><rect x="705.9" y="787" width="138.1" height="16" fill="#edc948" rx="1"/><text x="707.9" y="799">handle express/lib/r…</text></g>
+<g><title>(anonymous) @nestjs/core/router/router-proxy.js:7 [@nestjs/core] — total 7.6%, self 0.2%</title><rect x="705.9" y="770" width="136.0" height="16" fill="#ff9da7" rx="1"/><text x="707.9" y="782">(anonymous) @nestjs/…</text></g>
+<g><title>use observability/http-observability.middleware.js:30 [app: observability/http-observability.middleware] — total 7.3%, self 0.2%</title><rect x="705.9" y="753" width="131.6" height="16" fill="#f28e2b" rx="1"/><text x="707.9" y="765">use observability/h…</text></g>
+<g><title>hrtimeBigInt node:internal/process/per_thread:99 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="705.9" y="736" width="1.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>hrtimeBigInt [V8 / native (program)] — total 0.1%, self 0.1%</title><rect x="705.9" y="719" width="0.8" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>isServicePath observability/observability.constants.js:7 [app: observability/observability.constants] — total 0.1%, self 0.1%</title><rect x="707.6" y="736" width="0.9" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>next express/lib/router/index.js:177 [express] — total 6.6%, self 0.1%</title><rect x="708.8" y="736" width="118.9" height="16" fill="#edc948" rx="1"/><text x="710.8" y="748">next express/lib/…</text></g>
+<g><title>getPathname express/lib/router/index.js:537 [express] — total 0.1%, self 0.0%</title><rect x="708.8" y="719" width="1.8" height="16" fill="#edc948" rx="1"/></g>
+<g><title>parseurl parseurl/index.js:35 [parseurl] — total 0.1%, self 0.0%</title><rect x="708.8" y="702" width="1.8" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>fresh parseurl/index.js:153 [parseurl] — total 0.1%, self 0.1%</title><rect x="708.8" y="685" width="1.8" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>matchLayer express/lib/router/index.js:583 [express] — total 0.2%, self 0.0%</title><rect x="710.9" y="719" width="3.1" height="16" fill="#edc948" rx="1"/></g>
+<g><title>match express/lib/router/layer.js:110 [express] — total 0.2%, self 0.1%</title><rect x="710.9" y="702" width="3.1" height="16" fill="#edc948" rx="1"/></g>
+<g><title>decode_param express/lib/router/layer.js:166 [express] — total 0.1%, self 0.1%</title><rect x="710.9" y="685" width="1.7" height="16" fill="#edc948" rx="1"/></g>
+<g><title>process_params express/lib/router/index.js:338 [express] — total 6.2%, self 0.0%</title><rect x="714.3" y="719" width="111.2" height="16" fill="#edc948" rx="1"/><text x="716.3" y="731">process_params e…</text></g>
+<g><title>param express/lib/router/index.js:359 [express] — total 6.2%, self 0.0%</title><rect x="714.5" y="702" width="111.0" height="16" fill="#edc948" rx="1"/><text x="716.5" y="714">param express/li…</text></g>
+<g><title>param express/lib/router/index.js:359 [express] — total 6.2%, self 0.0%</title><rect x="714.5" y="685" width="110.7" height="16" fill="#edc948" rx="1"/><text x="716.5" y="697">param express/li…</text></g>
+<g><title>(anonymous) express/lib/router/index.js:280 [express] — total 6.2%, self 0.0%</title><rect x="714.5" y="668" width="110.6" height="16" fill="#edc948" rx="1"/><text x="716.5" y="680">(anonymous) expr…</text></g>
+<g><title>trim_prefix express/lib/router/index.js:293 [express] — total 6.1%, self 0.0%</title><rect x="714.5" y="651" width="110.2" height="16" fill="#edc948" rx="1"/><text x="716.5" y="663">trim_prefix expr…</text></g>
+<g><title>handle express/lib/router/layer.js:86 [express] — total 6.1%, self 0.1%</title><rect x="714.5" y="634" width="110.1" height="16" fill="#edc948" rx="1"/><text x="716.5" y="646">handle express/l…</text></g>
+<g><title>(anonymous) @nestjs/core/router/router-proxy.js:7 [@nestjs/core] — total 6.1%, self 0.2%</title><rect x="714.5" y="617" width="109.0" height="16" fill="#ff9da7" rx="1"/><text x="716.5" y="629">(anonymous) @ne…</text></g>
+<g><title>use database/request-context.js:22 [app: database/request-context] — total 5.9%, self 0.2%</title><rect x="714.5" y="600" width="105.6" height="16" fill="#f28e2b" rx="1"/><text x="716.5" y="612">use database/re…</text></g>
+<g><title>randomUUID node:internal/crypto/random:436 [Node.js core (node:*)] — total 0.3%, self 0.1%</title><rect x="714.9" y="583" width="5.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>getBufferedUUID node:internal/crypto/random:418 [Node.js core (node:*)] — total 0.2%, self 0.1%</title><rect x="714.9" y="566" width="4.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>randomFillSync node:internal/crypto/random:129 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="714.9" y="549" width="0.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>run [V8 / native (program)] — total 0.0%, self 0.0%</title><rect x="715.1" y="532" width="0.1" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>serializeUUID node:internal/crypto/random:393 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="715.7" y="549" width="0.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>res.cookie express/lib/response.js:862 [express] — total 0.9%, self 0.2%</title><rect x="720.5" y="583" width="16.3" height="16" fill="#edc948" rx="1"/></g>
+<g><title>append express/lib/response.js:744 [express] — total 0.2%, self 0.0%</title><rect x="720.5" y="566" width="4.0" height="16" fill="#edc948" rx="1"/></g>
+<g><title>header express/lib/response.js:777 [express] — total 0.2%, self 0.1%</title><rect x="720.5" y="549" width="2.9" height="16" fill="#edc948" rx="1"/></g>
+<g><title>setHeader node:_http_outgoing:700 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="720.5" y="532" width="1.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>checkInvalidHeaderChar node:_http_common:281 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="720.5" y="515" width="0.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>wrappedFn node:internal/errors:538 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="721.7" y="515" width="0.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) node:_http_outgoing:670 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="721.7" y="498" width="0.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>checkIsHttpToken node:_http_common:243 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="721.7" y="481" width="0.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>res.get express/lib/response.js:811 [express] — total 0.0%, self 0.0%</title><rect x="723.7" y="549" width="0.3" height="16" fill="#edc948" rx="1"/></g>
+<g><title>getHeader node:_http_outgoing:801 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="723.7" y="532" width="0.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>module.exports utils-merge/index.js:16 [utils-merge] — total 0.1%, self 0.1%</title><rect x="724.8" y="566" width="1.1" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>serialize cookie/index.js:185 [cookie] — total 0.4%, self 0.4%</title><rect x="726.2" y="566" width="7.0" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>run node:internal/async_local_storage/async_context_frame:58 [Node.js core (node:*)] — total 4.4%, self 0.0%</title><rect x="737.0" y="583" width="78.4" height="16" fill="#76b7b2" rx="1"/><text x="739.0" y="595">run node:in…</text></g>
+<g><title>(anonymous) database/request-context.js:30 [app: database/request-context] — total 4.0%, self 0.0%</title><rect x="737.0" y="566" width="71.5" height="16" fill="#f28e2b" rx="1"/><text x="739.0" y="578">(anonymou…</text></g>
+<g><title>next express/lib/router/index.js:177 [express] — total 4.0%, self 0.1%</title><rect x="737.0" y="549" width="71.4" height="16" fill="#edc948" rx="1"/><text x="739.0" y="561">next expr…</text></g>
+<g><title>getPathname express/lib/router/index.js:537 [express] — total 0.0%, self 0.0%</title><rect x="737.0" y="532" width="0.2" height="16" fill="#edc948" rx="1"/></g>
+<g><title>parseurl parseurl/index.js:35 [parseurl] — total 0.0%, self 0.0%</title><rect x="737.0" y="515" width="0.2" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>fresh parseurl/index.js:153 [parseurl] — total 0.0%, self 0.0%</title><rect x="737.0" y="498" width="0.2" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>matchLayer express/lib/router/index.js:583 [express] — total 0.2%, self 0.0%</title><rect x="737.5" y="532" width="3.3" height="16" fill="#edc948" rx="1"/></g>
+<g><title>match express/lib/router/layer.js:110 [express] — total 0.2%, self 0.0%</title><rect x="737.5" y="515" width="3.3" height="16" fill="#edc948" rx="1"/></g>
+<g><title>decode_param express/lib/router/layer.js:166 [express] — total 0.2%, self 0.2%</title><rect x="737.5" y="498" width="2.4" height="16" fill="#edc948" rx="1"/></g>
+<g><title>process_params express/lib/router/index.js:338 [express] — total 3.7%, self 0.0%</title><rect x="741.1" y="532" width="66.3" height="16" fill="#edc948" rx="1"/><text x="743.1" y="544">process_p…</text></g>
+<g><title>param express/lib/router/index.js:359 [express] — total 3.7%, self 0.0%</title><rect x="741.2" y="515" width="66.2" height="16" fill="#edc948" rx="1"/><text x="743.2" y="527">param exp…</text></g>
+<g><title>param express/lib/router/index.js:359 [express] — total 3.7%, self 0.0%</title><rect x="741.2" y="498" width="65.7" height="16" fill="#edc948" rx="1"/><text x="743.2" y="510">param ex…</text></g>
+<g><title>(anonymous) express/lib/router/index.js:280 [express] — total 3.7%, self 0.0%</title><rect x="741.2" y="481" width="65.7" height="16" fill="#edc948" rx="1"/><text x="743.2" y="493">(anonymo…</text></g>
+<g><title>trim_prefix express/lib/router/index.js:293 [express] — total 3.6%, self 0.0%</title><rect x="741.2" y="464" width="65.3" height="16" fill="#edc948" rx="1"/><text x="743.2" y="476">trim_pre…</text></g>
+<g><title>handle express/lib/router/layer.js:86 [express] — total 3.6%, self 0.1%</title><rect x="741.2" y="447" width="65.1" height="16" fill="#edc948" rx="1"/><text x="743.2" y="459">handle e…</text></g>
+<g><title>(anonymous) @nestjs/core/router/router-proxy.js:7 [@nestjs/core] — total 3.5%, self 0.0%</title><rect x="741.2" y="430" width="63.5" height="16" fill="#ff9da7" rx="1"/><text x="743.2" y="442">(anonymo…</text></g>
+<g><title>use common/middleware/instance-id.middleware.js:14 [app: common/middleware/instance-id.middleware] — total 3.5%, self 0.0%</title><rect x="741.2" y="413" width="63.5" height="16" fill="#f28e2b" rx="1"/><text x="743.2" y="425">use comm…</text></g>
+<g><title>next express/lib/router/index.js:177 [express] — total 3.3%, self 0.1%</title><rect x="741.2" y="396" width="59.9" height="16" fill="#edc948" rx="1"/><text x="743.2" y="408">next exp…</text></g>
+<g><title>matchLayer express/lib/router/index.js:583 [express] — total 0.1%, self 0.0%</title><rect x="741.4" y="379" width="2.0" height="16" fill="#edc948" rx="1"/></g>
+<g><title>match express/lib/router/layer.js:110 [express] — total 0.1%, self 0.0%</title><rect x="741.4" y="362" width="2.0" height="16" fill="#edc948" rx="1"/></g>
+<g><title>decode_param express/lib/router/layer.js:166 [express] — total 0.1%, self 0.1%</title><rect x="741.4" y="345" width="1.3" height="16" fill="#edc948" rx="1"/></g>
+<g><title>process_params express/lib/router/index.js:338 [express] — total 3.1%, self 0.0%</title><rect x="743.7" y="379" width="55.8" height="16" fill="#edc948" rx="1"/><text x="745.7" y="391">process…</text></g>
+<g><title>param express/lib/router/index.js:359 [express] — total 3.1%, self 0.0%</title><rect x="743.7" y="362" width="55.8" height="16" fill="#edc948" rx="1"/><text x="745.7" y="374">param e…</text></g>
+<g><title>param express/lib/router/index.js:359 [express] — total 3.1%, self 0.0%</title><rect x="743.7" y="345" width="55.4" height="16" fill="#edc948" rx="1"/><text x="745.7" y="357">param e…</text></g>
+<g><title>(anonymous) express/lib/router/index.js:280 [express] — total 3.1%, self 0.0%</title><rect x="743.7" y="328" width="55.1" height="16" fill="#edc948" rx="1"/><text x="745.7" y="340">(anonym…</text></g>
+<g><title>trim_prefix express/lib/router/index.js:293 [express] — total 3.0%, self 0.0%</title><rect x="743.7" y="311" width="54.4" height="16" fill="#edc948" rx="1"/><text x="745.7" y="323">trim_pr…</text></g>
+<g><title>handle express/lib/router/layer.js:86 [express] — total 3.0%, self 0.0%</title><rect x="743.7" y="294" width="54.1" height="16" fill="#edc948" rx="1"/><text x="745.7" y="306">handle …</text></g>
+<g><title>(anonymous) @nestjs/core/router/router-proxy.js:7 [@nestjs/core] — total 3.0%, self 0.0%</title><rect x="743.7" y="277" width="53.7" height="16" fill="#ff9da7" rx="1"/><text x="745.7" y="289">(anonym…</text></g>
+<g><title>use common/middleware/synthetic-delay.middleware.js:12 [app: common/middleware/synthetic-delay.middleware] — total 3.0%, self 0.6%</title><rect x="743.7" y="260" width="53.2" height="16" fill="#f28e2b" rx="1"/><text x="745.7" y="272">use co…</text></g>
+<g><title>next express/lib/router/index.js:177 [express] — total 2.4%, self 0.7%</title><rect x="743.7" y="243" width="43.1" height="16" fill="#edc948" rx="1"/><text x="745.7" y="255">next …</text></g>
+<g><title>_handles_method express/lib/router/route.js:58 [express] — total 0.1%, self 0.1%</title><rect x="743.7" y="226" width="0.8" height="16" fill="#edc948" rx="1"/></g>
+<g><title>matchLayer express/lib/router/index.js:583 [express] — total 0.5%, self 0.0%</title><rect x="744.9" y="226" width="8.1" height="16" fill="#edc948" rx="1"/></g>
+<g><title>match express/lib/router/layer.js:110 [express] — total 0.5%, self 0.4%</title><rect x="744.9" y="209" width="8.1" height="16" fill="#edc948" rx="1"/></g>
+<g><title>decode_param express/lib/router/layer.js:166 [express] — total 0.1%, self 0.1%</title><rect x="744.9" y="192" width="1.2" height="16" fill="#edc948" rx="1"/></g>
+<g><title>process_params express/lib/router/index.js:338 [express] — total 1.1%, self 0.0%</title><rect x="753.3" y="226" width="20.1" height="16" fill="#edc948" rx="1"/></g>
+<g><title>(anonymous) express/lib/router/index.js:280 [express] — total 0.7%, self 0.1%</title><rect x="753.3" y="209" width="12.0" height="16" fill="#edc948" rx="1"/></g>
+<g><title>handle express/lib/router/layer.js:86 [express] — total 0.6%, self 0.0%</title><rect x="753.3" y="192" width="11.0" height="16" fill="#edc948" rx="1"/></g>
+<g><title>dispatch express/lib/router/route.js:101 [express] — total 0.6%, self 0.0%</title><rect x="753.3" y="175" width="10.1" height="16" fill="#edc948" rx="1"/></g>
+<g><title>next express/lib/router/route.js:121 [express] — total 0.5%, self 0.0%</title><rect x="753.3" y="158" width="9.4" height="16" fill="#edc948" rx="1"/></g>
+<g><title>handle express/lib/router/layer.js:86 [express] — total 0.5%, self 0.1%</title><rect x="753.3" y="141" width="9.3" height="16" fill="#edc948" rx="1"/></g>
+<g><title>(anonymous) @nestjs/core/router/router-proxy.js:7 [@nestjs/core] — total 0.5%, self 0.0%</title><rect x="753.3" y="124" width="8.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>(anonymous) @nestjs/core/router/router-execution-context.js:40 [@nestjs/core] — total 0.4%, self 0.1%</title><rect x="753.3" y="107" width="7.3" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>intercept @nestjs/core/interceptors/interceptors-consumer.js:10 [@nestjs/core] — total 0.3%, self 0.2%</title><rect x="753.5" y="90" width="4.6" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>param express/lib/router/index.js:359 [express] — total 0.4%, self 0.0%</title><rect x="765.7" y="209" width="7.8" height="16" fill="#edc948" rx="1"/></g>
+<g><title>param express/lib/router/index.js:359 [express] — total 0.4%, self 0.0%</title><rect x="765.7" y="192" width="7.4" height="16" fill="#edc948" rx="1"/></g>
+<g><title>(anonymous) express/lib/router/index.js:280 [express] — total 0.4%, self 0.0%</title><rect x="765.7" y="175" width="7.3" height="16" fill="#edc948" rx="1"/></g>
+<g><title>handle express/lib/router/layer.js:86 [express] — total 0.4%, self 0.0%</title><rect x="765.7" y="158" width="7.1" height="16" fill="#edc948" rx="1"/></g>
+<g><title>dispatch express/lib/router/route.js:101 [express] — total 0.4%, self 0.0%</title><rect x="765.7" y="141" width="7.0" height="16" fill="#edc948" rx="1"/></g>
+<g><title>next express/lib/router/route.js:121 [express] — total 0.4%, self 0.0%</title><rect x="765.7" y="124" width="6.6" height="16" fill="#edc948" rx="1"/></g>
+<g><title>handle express/lib/router/layer.js:86 [express] — total 0.4%, self 0.0%</title><rect x="765.7" y="107" width="6.5" height="16" fill="#edc948" rx="1"/></g>
+<g><title>(anonymous) @nestjs/core/router/router-proxy.js:7 [@nestjs/core] — total 0.4%, self 0.0%</title><rect x="765.7" y="90" width="6.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>(anonymous) @nestjs/core/router/router-execution-context.js:40 [@nestjs/core] — total 0.3%, self 0.2%</title><rect x="765.7" y="73" width="5.3" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>intercept @nestjs/core/interceptors/interceptors-consumer.js:10 [@nestjs/core] — total 0.1%, self 0.1%</title><rect x="765.7" y="56" width="2.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>setHeader node:_http_outgoing:700 [Node.js core (node:*)] — total 0.2%, self 0.1%</title><rect x="801.5" y="396" width="2.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>wrappedFn node:internal/errors:538 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="801.5" y="379" width="0.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) node:_http_outgoing:670 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="801.5" y="362" width="0.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>checkIsHttpToken node:_http_common:243 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="801.5" y="345" width="0.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>enterWith node:internal/async_local_storage/async_context_frame:53 [Node.js core (node:*)] — total 0.3%, self 0.0%</title><rect x="808.9" y="566" width="5.7" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>AsyncContextFrame node:internal/async_context_frame:43 [Node.js core (node:*)] — total 0.3%, self 0.3%</title><rect x="808.9" y="549" width="5.7" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>setHeader node:_http_outgoing:700 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="815.7" y="583" width="0.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>once node:events:651 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="828.0" y="736" width="0.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>addListener node:events:615 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="828.0" y="719" width="0.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>pathOf observability/observability.constants.js:10 [app: observability/observability.constants] — total 0.3%, self 0.3%</title><rect x="828.6" y="736" width="4.5" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>setHeader node:_http_outgoing:700 [Node.js core (node:*)] — total 0.3%, self 0.2%</title><rect x="859.8" y="1093" width="4.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>wrappedFn node:internal/errors:538 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="859.9" y="1076" width="1.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) node:_http_outgoing:670 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="859.9" y="1059" width="1.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>checkIsHttpToken node:_http_common:243 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="859.9" y="1042" width="1.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>parseExtendedQueryString express/lib/utils.js:288 [express] — total 2.3%, self 0.1%</title><rect x="894.9" y="1195" width="41.1" height="16" fill="#edc948" rx="1"/><text x="896.9" y="1207">parse…</text></g>
+<g><title>module.exports qs/lib/parse.js:347 [qs] — total 2.2%, self 0.5%</title><rect x="894.9" y="1178" width="39.5" height="16" fill="#4e79a7" rx="1"/><text x="896.9" y="1190">modu…</text></g>
+<g><title>merge qs/lib/utils.js:69 [qs] — total 0.1%, self 0.1%</title><rect x="895.1" y="1161" width="1.3" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>normalizeParseOptions qs/lib/parse.js:286 [qs] — total 0.0%, self 0.0%</title><rect x="896.8" y="1161" width="0.2" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>parseQueryStringKeys qs/lib/parse.js:272 [qs] — total 0.4%, self 0.0%</title><rect x="897.3" y="1161" width="7.3" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>parseObject qs/lib/parse.js:158 [qs] — total 0.3%, self 0.3%</title><rect x="897.3" y="1144" width="4.9" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>splitKeyIntoSegments qs/lib/parse.js:216 [qs] — total 0.1%, self 0.1%</title><rect x="902.5" y="1144" width="1.4" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>parseQueryStringValues qs/lib/parse.js:60 [qs] — total 1.1%, self 0.6%</title><rect x="904.9" y="1161" width="20.3" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>decode qs/lib/utils.js:172 [qs] — total 0.4%, self 0.4%</title><rect x="904.9" y="1144" width="6.1" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>maybeMap qs/lib/utils.js:316 [qs] — total 0.2%, self 0.0%</title><rect x="911.2" y="1144" width="3.1" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>(anonymous) qs/lib/parse.js:118 [qs] — total 0.2%, self 0.0%</title><rect x="911.2" y="1127" width="3.1" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>decode qs/lib/utils.js:172 [qs] — total 0.2%, self 0.2%</title><rect x="911.2" y="1110" width="3.1" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>restore express/lib/router/index.js:631 [express] — total 0.1%, self 0.1%</title><rect x="943.8" y="1297" width="0.7" height="16" fill="#edc948" rx="1"/></g>
+<g><title>get node:_http_incoming:121 [Node.js core (node:*)] — total 1.0%, self 0.0%</title><rect x="951.3" y="1365" width="17.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_addHeaderLine node:_http_incoming:453 [Node.js core (node:*)] — total 1.0%, self 0.9%</title><rect x="951.3" y="1348" width="17.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>matchKnownFields node:_http_incoming:347 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="951.3" y="1331" width="1.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>resetSocketTimeout node:_http_server:1299 [Node.js core (node:*)] — total 0.2%, self 0.0%</title><rect x="969.6" y="1365" width="2.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>setStreamTimeout node:internal/stream_base_commons:245 [Node.js core (node:*)] — total 0.2%, self 0.1%</title><rect x="969.6" y="1348" width="2.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>clearTimeout node:timers:144 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="969.6" y="1331" width="1.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>unenroll node:timers:73 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="969.6" y="1314" width="0.7" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>ServerResponse node:_http_server:204 [Node.js core (node:*)] — total 0.2%, self 0.1%</title><rect x="972.3" y="1365" width="2.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>OutgoingMessage node:_http_outgoing:110 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="972.3" y="1348" width="1.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Stream node:internal/streams/legacy:11 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="972.3" y="1331" width="1.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>EventEmitter node:events:209 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="972.3" y="1314" width="1.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) node:events:332 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="972.3" y="1297" width="0.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>parserOnMessageComplete node:_http_common:143 [Node.js core (node:*)] — total 0.2%, self 0.1%</title><rect x="994.4" y="1399" width="2.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Readable.push node:internal/streams/readable:395 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="994.4" y="1382" width="0.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>readableAddChunkPushByteMode node:internal/streams/readable:471 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="994.4" y="1365" width="0.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>onEofChunk node:internal/streams/readable:800 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="994.4" y="1348" width="0.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>processImmediate node:internal/timers:525 [Node.js core (node:*)] — total 0.4%, self 0.0%</title><rect x="997.7" y="1399" width="6.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) node:internal/perf/observe:127 [Node.js core (node:*)] — total 0.3%, self 0.1%</title><rect x="997.7" y="1382" width="5.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) node:internal/perf/observe:354 [Node.js core (node:*)] — total 0.2%, self 0.0%</title><rect x="997.7" y="1365" width="4.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) prom-client/lib/metrics/gc.js:45 [prom-client] — total 0.2%, self 0.1%</title><rect x="997.7" y="1348" width="3.4" height="16" fill="#edc948" rx="1"/></g>
+<g><title>observeWithoutExemplar prom-client/lib/histogram.js:73 [prom-client] — total 0.1%, self 0.0%</title><rect x="998.0" y="1331" width="2.1" height="16" fill="#edc948" rx="1"/></g>
+<g><title>(anonymous) prom-client/lib/histogram.js:232 [prom-client] — total 0.1%, self 0.1%</title><rect x="998.0" y="1314" width="1.5" height="16" fill="#edc948" rx="1"/></g>
+<g><title>processTicksAndRejections node:internal/process/task_queues:72 [Node.js core (node:*)] — total 43.9%, self 0.4%</title><rect x="1004.3" y="1399" width="789.2" height="16" fill="#76b7b2" rx="1"/><text x="1006.3" y="1411">processTicksAndRejections node:internal/process/task_queues:72</text></g>
+<g><title>afterWriteTick node:internal/streams/writable:695 [Node.js core (node:*)] — total 3.7%, self 0.0%</title><rect x="1004.3" y="1382" width="66.1" height="16" fill="#76b7b2" rx="1"/><text x="1006.3" y="1394">afterWrit…</text></g>
+<g><title>afterWrite node:internal/streams/writable:701 [Node.js core (node:*)] — total 3.7%, self 0.0%</title><rect x="1004.3" y="1365" width="65.8" height="16" fill="#76b7b2" rx="1"/><text x="1006.3" y="1377">afterWrit…</text></g>
+<g><title>callback node:internal/streams/writable:766 [Node.js core (node:*)] — total 3.7%, self 0.1%</title><rect x="1004.3" y="1348" width="65.6" height="16" fill="#76b7b2" rx="1"/><text x="1006.3" y="1360">callback…</text></g>
+<g><title>onFinish node:_http_outgoing:1158 [Node.js core (node:*)] — total 3.6%, self 0.1%</title><rect x="1004.4" y="1331" width="64.2" height="16" fill="#76b7b2" rx="1"/><text x="1006.4" y="1343">onFinish…</text></g>
+<g><title>emit node:events:489 [Node.js core (node:*)] — total 3.5%, self 0.2%</title><rect x="1004.4" y="1314" width="63.0" height="16" fill="#76b7b2" rx="1"/><text x="1006.4" y="1326">emit nod…</text></g>
+<g><title>resOnFinish node:_http_server:1096 [Node.js core (node:*)] — total 1.1%, self 0.2%</title><rect x="1004.6" y="1297" width="19.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_dump node:_http_incoming:509 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1004.6" y="1280" width="2.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Readable.read node:internal/streams/readable:657 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1004.6" y="1263" width="1.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>endReadable node:internal/streams/readable:1761 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1004.6" y="1246" width="0.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Readable.removeAllListeners node:internal/streams/readable:1216 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1006.0" y="1263" width="0.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>clearIncoming node:_http_server:1083 [Node.js core (node:*)] — total 0.3%, self 0.2%</title><rect x="1007.0" y="1280" width="5.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Readable.on node:internal/streams/readable:1153 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1007.0" y="1263" width="1.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>addListener node:events:615 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1007.0" y="1246" width="1.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_addListener node:events:545 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="1007.0" y="1229" width="1.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>detachSocket node:_http_server:307 [Node.js core (node:*)] — total 0.2%, self 0.0%</title><rect x="1012.3" y="1280" width="3.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Readable.removeListener node:internal/streams/readable:1194 [Node.js core (node:*)] — total 0.2%, self 0.1%</title><rect x="1012.3" y="1263" width="3.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>removeListener node:events:680 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="1012.3" y="1246" width="1.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>setStreamTimeout node:internal/stream_base_commons:245 [Node.js core (node:*)] — total 0.2%, self 0.1%</title><rect x="1015.9" y="1280" width="3.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>reuseOrCreateUnrefTimeout node:internal/timers:465 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1015.9" y="1263" width="2.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>unrefActive node:internal/timers:392 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1015.9" y="1246" width="2.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>insertGuarded node:internal/timers:400 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1015.9" y="1229" width="2.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>insert node:internal/timers:426 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1016.0" y="1212" width="1.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>getLibuvNow [V8 / native (program)] — total 0.0%, self 0.0%</title><rect x="1016.0" y="1195" width="0.6" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>wrapper node:events:635 [Node.js core (node:*)] — total 2.3%, self 0.3%</title><rect x="1024.1" y="1297" width="40.5" height="16" fill="#76b7b2" rx="1"/><text x="1026.1" y="1309">wrap…</text></g>
+<g><title>(anonymous) observability/http-observability.middleware.js:35 [app: observability/http-observability.middleware] — total 1.9%, self 0.2%</title><rect x="1024.1" y="1280" width="34.0" height="16" fill="#f28e2b" rx="1"/><text x="1026.1" y="1292">(an…</text></g>
+<g><title>hrtimeBigInt node:internal/process/per_thread:99 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1024.2" y="1263" width="0.7" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>hrtimeBigInt [V8 / native (program)] — total 0.0%, self 0.0%</title><rect x="1024.2" y="1246" width="0.3" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>observe observability/metrics.service.js:33 [app: observability/metrics.service] — total 1.6%, self 0.2%</title><rect x="1025.2" y="1263" width="28.8" height="16" fill="#f28e2b" rx="1"/><text x="1027.2" y="1275">obs…</text></g>
+<g><title>incWithoutExemplar prom-client/lib/counter.js:40 [prom-client] — total 0.4%, self 0.1%</title><rect x="1025.2" y="1246" width="6.7" height="16" fill="#edc948" rx="1"/></g>
+<g><title>setValue prom-client/lib/counter.js:138 [prom-client] — total 0.2%, self 0.2%</title><rect x="1025.3" y="1229" width="3.8" height="16" fill="#edc948" rx="1"/></g>
+<g><title>validateLabel prom-client/lib/validation.js:17 [prom-client] — total 0.0%, self 0.0%</title><rect x="1029.4" y="1229" width="0.4" height="16" fill="#edc948" rx="1"/></g>
+<g><title>observeWithoutExemplar prom-client/lib/histogram.js:73 [prom-client] — total 1.0%, self 0.3%</title><rect x="1032.2" y="1246" width="18.5" height="16" fill="#edc948" rx="1"/></g>
+<g><title>(anonymous) prom-client/lib/histogram.js:232 [prom-client] — total 0.7%, self 0.6%</title><rect x="1032.2" y="1229" width="12.7" height="16" fill="#edc948" rx="1"/></g>
+<g><title>hashObject prom-client/lib/util.js:88 [prom-client] — total 0.0%, self 0.0%</title><rect x="1032.7" y="1212" width="0.2" height="16" fill="#edc948" rx="1"/></g>
+<g><title>validateLabel prom-client/lib/validation.js:17 [prom-client] — total 0.1%, self 0.1%</title><rect x="1033.2" y="1212" width="0.8" height="16" fill="#edc948" rx="1"/></g>
+<g><title>routeTemplate observability/http-observability.middleware.js:18 [app: observability/http-observability.middleware] — total 0.0%, self 0.0%</title><rect x="1054.3" y="1263" width="0.4" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>removeListener node:events:680 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1058.4" y="1280" width="0.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>emitCloseNT node:internal/streams/destroy:133 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1070.8" y="1382" width="0.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>emitReadable_ node:internal/streams/readable:851 [Node.js core (node:*)] — total 3.8%, self 0.0%</title><rect x="1071.8" y="1382" width="68.1" height="16" fill="#76b7b2" rx="1"/><text x="1073.8" y="1394">emitReada…</text></g>
+<g><title>flow node:internal/streams/readable:1315 [Node.js core (node:*)] — total 3.8%, self 0.1%</title><rect x="1071.9" y="1365" width="67.7" height="16" fill="#76b7b2" rx="1"/><text x="1073.9" y="1377">flow node…</text></g>
+<g><title>Socket.read node:net:1131 [Node.js core (node:*)] — total 3.7%, self 0.1%</title><rect x="1071.9" y="1348" width="66.1" height="16" fill="#76b7b2" rx="1"/><text x="1073.9" y="1360">Socket.re…</text></g>
+<g><title>Readable.read node:internal/streams/readable:657 [Node.js core (node:*)] — total 3.6%, self 0.2%</title><rect x="1072.0" y="1331" width="64.2" height="16" fill="#76b7b2" rx="1"/><text x="1074.0" y="1343">Readable…</text></g>
+<g><title>emit node:events:489 [Node.js core (node:*)] — total 3.1%, self 0.0%</title><rect x="1072.0" y="1314" width="55.0" height="16" fill="#76b7b2" rx="1"/><text x="1074.0" y="1326">emit no…</text></g>
+<g><title>(anonymous) ioredis/built/DataHandler.js:25 [ioredis] — total 3.0%, self 0.1%</title><rect x="1072.0" y="1297" width="54.5" height="16" fill="#ff9da7" rx="1"/><text x="1074.0" y="1309">(anonym…</text></g>
+<g><title>execute redis-parser/lib/parser.js:491 [redis-parser] — total 3.0%, self 0.2%</title><rect x="1072.0" y="1280" width="52.9" height="16" fill="#59a14f" rx="1"/><text x="1074.0" y="1292">execut…</text></g>
+<g><title>concatBulkBuffer redis-parser/lib/parser.js:397 [redis-parser] — total 0.0%, self 0.0%</title><rect x="1072.0" y="1263" width="0.5" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>copy node:buffer:910 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1072.0" y="1246" width="0.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>parseType redis-parser/lib/parser.js:291 [redis-parser] — total 0.2%, self 0.0%</title><rect x="1072.8" y="1263" width="2.5" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>parseBulkString redis-parser/lib/parser.js:145 [redis-parser] — total 0.1%, self 0.1%</title><rect x="1072.8" y="1246" width="2.2" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>slice node:buffer:1291 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1072.8" y="1229" width="1.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>subarray node:buffer:1283 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1072.8" y="1212" width="0.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>returnReply ioredis/built/DataHandler.js:20 [ioredis] — total 2.6%, self 0.4%</title><rect x="1075.6" y="1263" width="46.3" height="16" fill="#ff9da7" rx="1"/><text x="1077.6" y="1275">retur…</text></g>
+<g><title>returnReply ioredis/built/DataHandler.js:50 [ioredis] — total 2.2%, self 0.2%</title><rect x="1075.6" y="1246" width="39.7" height="16" fill="#ff9da7" rx="1"/><text x="1077.6" y="1258">retu…</text></g>
+<g><title>(anonymous) ioredis/built/Command.js:321 [ioredis] — total 1.9%, self 0.1%</title><rect x="1075.6" y="1229" width="33.8" height="16" fill="#ff9da7" rx="1"/><text x="1077.6" y="1241">(an…</text></g>
+<g><title>_clearTimers ioredis/built/Command.js:263 [ioredis] — total 1.2%, self 0.7%</title><rect x="1075.6" y="1212" width="21.0" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>clearTimeout node:timers:144 [Node.js core (node:*)] — total 0.5%, self 0.1%</title><rect x="1075.6" y="1195" width="9.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>unenroll node:timers:73 [Node.js core (node:*)] — total 0.4%, self 0.4%</title><rect x="1075.6" y="1178" width="7.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>decRefCount node:internal/timers:377 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1075.8" y="1161" width="0.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>toggleTimerRef [V8 / native (program)] — total 0.0%, self 0.0%</title><rect x="1075.8" y="1144" width="0.1" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>transformReply ioredis/built/Command.js:177 [ioredis] — total 0.6%, self 0.0%</title><rect x="1096.8" y="1212" width="10.8" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>convertBufferToString ioredis/built/utils/index.js:23 [ioredis] — total 0.6%, self 0.1%</title><rect x="1096.8" y="1195" width="10.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>toString node:buffer:918 [Node.js core (node:*)] — total 0.5%, self 0.2%</title><rect x="1096.8" y="1178" width="8.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>utf8Slice [V8 / native (program)] — total 0.2%, self 0.2%</title><rect x="1097.0" y="1161" width="3.8" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>checkFlag ioredis/built/Command.js:76 [ioredis] — total 0.1%, self 0.1%</title><rect x="1109.6" y="1229" width="0.7" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>handleSubscriberReply ioredis/built/DataHandler.js:77 [ioredis] — total 0.0%, self 0.0%</title><rect x="1110.6" y="1229" width="0.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>shiftCommand ioredis/built/DataHandler.js:176 [ioredis] — total 0.1%, self 0.1%</title><rect x="1111.0" y="1229" width="1.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>fromList node:internal/streams/readable:1648 [Node.js core (node:*)] — total 0.3%, self 0.3%</title><rect x="1127.2" y="1314" width="4.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>endReadableNT node:internal/streams/readable:1771 [Node.js core (node:*)] — total 0.4%, self 0.1%</title><rect x="1140.2" y="1382" width="6.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>destroy node:internal/streams/destroy:49 [Node.js core (node:*)] — total 0.2%, self 0.0%</title><rect x="1140.2" y="1365" width="2.7" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_destroy node:internal/streams/destroy:90 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1140.2" y="1348" width="2.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_destroy node:_http_incoming:274 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="1140.2" y="1331" width="1.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>onDestroy node:internal/streams/destroy:93 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1140.2" y="1314" width="0.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>emit node:events:489 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1143.2" y="1365" width="1.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>socketOnEnd node:_http_server:932 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1143.3" y="1348" width="0.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Socket.end node:net:1087 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1143.3" y="1331" width="0.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Writable.end node:internal/streams/writable:810 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1143.3" y="1314" width="0.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>finish node:internal/streams/writable:951 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1146.6" y="1382" width="1.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Writable.destroy node:internal/streams/writable:1116 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1146.6" y="1365" width="1.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>destroy node:internal/streams/destroy:49 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1146.6" y="1348" width="1.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_destroy node:internal/streams/destroy:90 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1146.6" y="1331" width="1.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Socket._destroy node:net:1159 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1146.6" y="1314" width="1.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>closeSocketHandle node:net:358 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1146.6" y="1297" width="0.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>close [V8 / native (program)] — total 0.1%, self 0.1%</title><rect x="1146.6" y="1280" width="0.7" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>runMicrotasks [V8 / native (program)] — total 35.5%, self 1.0%</title><rect x="1147.9" y="1382" width="638.3" height="16" fill="#bab0ac" rx="1"/><text x="1149.9" y="1394">runMicrotasks</text></g>
+<g><title>(anonymous) @nestjs/core/router/router-execution-context.js:173 [@nestjs/core] — total 17.3%, self 0.2%</title><rect x="1147.9" y="1365" width="311.1" height="16" fill="#ff9da7" rx="1"/><text x="1149.9" y="1377">(anonymous) @nestjs/core/router/router-execution…</text></g>
+<g><title>apply @nestjs/core/router/router-response-controller.js:14 [@nestjs/core] — total 17.1%, self 0.3%</title><rect x="1147.9" y="1348" width="308.1" height="16" fill="#ff9da7" rx="1"/><text x="1149.9" y="1360">apply @nestjs/core/router/router-response-contro…</text></g>
+<g><title>reply @nestjs/platform-express/adapters/express-adapter.js:26 [@nestjs/platform-express] — total 16.9%, self 0.2%</title><rect x="1147.9" y="1331" width="303.4" height="16" fill="#9c755f" rx="1"/><text x="1149.9" y="1343">reply @nestjs/platform-express/adapters/express…</text></g>
+<g><title>getHeader node:_http_outgoing:801 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="1148.2" y="1314" width="2.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>json express/lib/response.js:250 [express] — total 6.3%, self 0.1%</title><rect x="1150.5" y="1314" width="112.3" height="16" fill="#edc948" rx="1"/><text x="1152.5" y="1326">json express/lib…</text></g>
+<g><title>app.&lt;computed&gt; express/lib/application.js:490 [express] — total 0.0%, self 0.0%</title><rect x="1150.5" y="1297" width="0.3" height="16" fill="#edc948" rx="1"/></g>
+<g><title>set express/lib/application.js:359 [express] — total 0.0%, self 0.0%</title><rect x="1150.5" y="1280" width="0.3" height="16" fill="#edc948" rx="1"/></g>
+<g><title>header express/lib/response.js:777 [express] — total 0.3%, self 0.1%</title><rect x="1151.1" y="1297" width="4.7" height="16" fill="#edc948" rx="1"/></g>
+<g><title>lookup mime/mime.js:102 [mime] — total 0.1%, self 0.1%</title><rect x="1151.1" y="1280" width="0.9" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>setHeader node:_http_outgoing:700 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1152.3" y="1280" width="1.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>checkInvalidHeaderChar node:_http_common:281 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1152.3" y="1263" width="0.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>res.get express/lib/response.js:811 [express] — total 0.0%, self 0.0%</title><rect x="1156.1" y="1297" width="0.3" height="16" fill="#edc948" rx="1"/></g>
+<g><title>getHeader node:_http_outgoing:801 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1156.1" y="1280" width="0.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>send express/lib/response.js:111 [express] — total 5.2%, self 0.1%</title><rect x="1156.7" y="1297" width="93.4" height="16" fill="#edc948" rx="1"/><text x="1158.7" y="1309">send express/…</text></g>
+<g><title>(anonymous) express/lib/request.js:467 [express] — total 0.1%, self 0.0%</title><rect x="1156.7" y="1280" width="2.1" height="16" fill="#edc948" rx="1"/></g>
+<g><title>res.get express/lib/response.js:811 [express] — total 0.1%, self 0.0%</title><rect x="1156.9" y="1263" width="1.3" height="16" fill="#edc948" rx="1"/></g>
+<g><title>getHeader node:_http_outgoing:801 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="1156.9" y="1246" width="1.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>end node:_http_outgoing:1173 [Node.js core (node:*)] — total 3.0%, self 0.1%</title><rect x="1159.3" y="1280" width="54.2" height="16" fill="#76b7b2" rx="1"/><text x="1161.3" y="1292">end nod…</text></g>
+<g><title>maybePrepareFinalChunk node:_http_outgoing:1060 [Node.js core (node:*)] — total 0.3%, self 0.0%</title><rect x="1159.5" y="1263" width="4.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_implicitHeader node:_http_server:403 [Node.js core (node:*)] — total 0.3%, self 0.0%</title><rect x="1159.5" y="1246" width="4.7" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>writeHead node:_http_server:408 [Node.js core (node:*)] — total 0.3%, self 0.1%</title><rect x="1159.5" y="1229" width="4.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_storeHeader node:_http_outgoing:456 [Node.js core (node:*)] — total 0.2%, self 0.2%</title><rect x="1159.5" y="1212" width="3.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Writable.uncork node:internal/streams/writable:522 [Node.js core (node:*)] — total 2.5%, self 0.0%</title><rect x="1164.7" y="1263" width="45.1" height="16" fill="#76b7b2" rx="1"/><text x="1166.7" y="1275">Writa…</text></g>
+<g><title>clearBuffer node:internal/streams/writable:746 [Node.js core (node:*)] — total 2.5%, self 0.0%</title><rect x="1164.7" y="1246" width="45.0" height="16" fill="#76b7b2" rx="1"/><text x="1166.7" y="1258">clear…</text></g>
+<g><title>doWrite node:internal/streams/writable:589 [Node.js core (node:*)] — total 2.5%, self 0.0%</title><rect x="1164.7" y="1229" width="44.3" height="16" fill="#76b7b2" rx="1"/><text x="1166.7" y="1241">doWri…</text></g>
+<g><title>Socket._writev node:net:1330 [Node.js core (node:*)] — total 2.5%, self 0.0%</title><rect x="1164.7" y="1212" width="44.3" height="16" fill="#76b7b2" rx="1"/><text x="1166.7" y="1224">Socke…</text></g>
+<g><title>Socket._writeGeneric node:net:1293 [Node.js core (node:*)] — total 2.5%, self 0.0%</title><rect x="1164.7" y="1195" width="44.2" height="16" fill="#76b7b2" rx="1"/><text x="1166.7" y="1207">Socke…</text></g>
+<g><title>writevGeneric node:internal/stream_base_commons:72 [Node.js core (node:*)] — total 2.4%, self 0.1%</title><rect x="1165.0" y="1178" width="43.7" height="16" fill="#76b7b2" rx="1"/><text x="1167.0" y="1190">write…</text></g>
+<g><title>afterWriteDispatched node:internal/stream_base_commons:132 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1165.0" y="1161" width="2.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>WritableState.onwrite node:internal/streams/writable:351 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1165.0" y="1144" width="1.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>onwrite node:internal/streams/writable:617 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="1165.0" y="1127" width="1.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>nextTick node:internal/process/task_queues:113 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1165.1" y="1110" width="0.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>writev [V8 / native (program)] — total 2.2%, self 2.2%</title><rect x="1167.3" y="1161" width="38.7" height="16" fill="#bab0ac" rx="1"/><text x="1169.3" y="1173">writ…</text></g>
+<g><title>write_ node:_http_outgoing:959 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1210.0" y="1263" width="1.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_send node:_http_outgoing:400 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1210.0" y="1246" width="1.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_writeRaw node:_http_outgoing:426 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1210.0" y="1229" width="0.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_flushOutput node:_http_outgoing:1319 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1210.0" y="1212" width="0.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Writable.write node:internal/streams/writable:506 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1210.0" y="1195" width="0.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_write node:internal/streams/writable:452 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1210.0" y="1178" width="0.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>from node:buffer:337 [Node.js core (node:*)] — total 0.4%, self 0.0%</title><rect x="1213.8" y="1280" width="6.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>fromString node:buffer:529 [Node.js core (node:*)] — total 0.4%, self 0.0%</title><rect x="1213.8" y="1263" width="6.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>fromStringFast node:buffer:496 [Node.js core (node:*)] — total 0.4%, self 0.0%</title><rect x="1213.8" y="1246" width="6.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>createPool node:buffer:179 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1213.8" y="1229" width="1.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>createUnsafeBuffer node:internal/buffer:1106 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="1213.8" y="1212" width="1.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>utf8Write node:internal/buffer:988 [Node.js core (node:*)] — total 0.3%, self 0.0%</title><rect x="1215.2" y="1229" width="4.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) [V8 / native (program)] — total 0.2%, self 0.2%</title><rect x="1215.2" y="1212" width="4.0" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>generateETag express/lib/utils.js:271 [express] — total 0.8%, self 0.0%</title><rect x="1220.5" y="1280" width="13.9" height="16" fill="#edc948" rx="1"/></g>
+<g><title>etag etag/index.js:70 [etag] — total 0.8%, self 0.1%</title><rect x="1220.5" y="1263" width="13.9" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>entitytag etag/index.js:39 [etag] — total 0.7%, self 0.0%</title><rect x="1220.5" y="1246" width="11.6" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>createHash node:crypto:150 [Node.js core (node:*)] — total 0.3%, self 0.0%</title><rect x="1220.5" y="1229" width="5.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Hash node:internal/crypto/hash:112 [Node.js core (node:*)] — total 0.3%, self 0.1%</title><rect x="1220.5" y="1212" width="4.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Hash [V8 / native (program)] — total 0.2%, self 0.2%</title><rect x="1220.5" y="1195" width="3.7" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>digest node:internal/crypto/hash:204 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1226.3" y="1229" width="2.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>digest [V8 / native (program)] — total 0.1%, self 0.1%</title><rect x="1226.3" y="1212" width="1.9" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>update node:internal/crypto/hash:186 [Node.js core (node:*)] — total 0.2%, self 0.0%</title><rect x="1228.7" y="1229" width="2.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>update [V8 / native (program)] — total 0.1%, self 0.1%</title><rect x="1228.7" y="1212" width="2.4" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>isstats etag/index.js:104 [etag] — total 0.1%, self 0.1%</title><rect x="1232.4" y="1246" width="0.9" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>header express/lib/response.js:777 [express] — total 0.2%, self 0.0%</title><rect x="1234.7" y="1280" width="3.1" height="16" fill="#edc948" rx="1"/></g>
+<g><title>setHeader node:_http_outgoing:700 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="1234.7" y="1263" width="2.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>checkInvalidHeaderChar node:_http_common:281 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="1234.7" y="1246" width="1.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>res.get express/lib/response.js:811 [express] — total 0.1%, self 0.0%</title><rect x="1238.1" y="1280" width="0.6" height="16" fill="#edc948" rx="1"/></g>
+<g><title>getHeader node:_http_outgoing:801 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="1238.1" y="1263" width="0.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>setCharset express/lib/utils.js:246 [express] — total 0.5%, self 0.0%</title><rect x="1239.1" y="1280" width="8.7" height="16" fill="#edc948" rx="1"/></g>
+<g><title>format content-type/index.js:65 [content-type] — total 0.2%, self 0.2%</title><rect x="1239.1" y="1263" width="3.0" height="16" fill="#8cd17d" rx="1"/></g>
+<g><title>parse content-type/index.js:106 [content-type] — total 0.3%, self 0.3%</title><rect x="1242.4" y="1263" width="4.7" height="16" fill="#8cd17d" rx="1"/></g>
+<g><title>stringify express/lib/response.js:1155 [express] — total 0.7%, self 0.7%</title><rect x="1250.4" y="1297" width="11.4" height="16" fill="#edc948" rx="1"/></g>
+<g><title>send express/lib/response.js:111 [express] — total 10.2%, self 0.2%</title><rect x="1263.1" y="1314" width="184.1" height="16" fill="#edc948" rx="1"/><text x="1265.1" y="1326">send express/lib/response.js…</text></g>
+<g><title>(anonymous) express/lib/request.js:467 [express] — total 0.2%, self 0.0%</title><rect x="1263.1" y="1297" width="3.7" height="16" fill="#edc948" rx="1"/></g>
+<g><title>get node:_http_incoming:121 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="1263.4" y="1280" width="0.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>res.get express/lib/response.js:811 [express] — total 0.1%, self 0.0%</title><rect x="1264.3" y="1280" width="1.6" height="16" fill="#edc948" rx="1"/></g>
+<g><title>getHeader node:_http_outgoing:801 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="1264.3" y="1263" width="1.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>app.&lt;computed&gt; express/lib/application.js:490 [express] — total 0.0%, self 0.0%</title><rect x="1267.1" y="1297" width="0.5" height="16" fill="#edc948" rx="1"/></g>
+<g><title>set express/lib/application.js:359 [express] — total 0.0%, self 0.0%</title><rect x="1267.1" y="1280" width="0.3" height="16" fill="#edc948" rx="1"/></g>
+<g><title>end node:_http_outgoing:1173 [Node.js core (node:*)] — total 5.5%, self 0.2%</title><rect x="1267.8" y="1297" width="98.8" height="16" fill="#76b7b2" rx="1"/><text x="1269.8" y="1309">end node:_http…</text></g>
+<g><title>maybePrepareFinalChunk node:_http_outgoing:1060 [Node.js core (node:*)] — total 0.6%, self 0.0%</title><rect x="1268.0" y="1280" width="10.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_implicitHeader node:_http_server:403 [Node.js core (node:*)] — total 0.6%, self 0.0%</title><rect x="1268.0" y="1263" width="9.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>writeHead node:_http_server:408 [Node.js core (node:*)] — total 0.5%, self 0.2%</title><rect x="1268.0" y="1246" width="9.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_storeHeader node:_http_outgoing:456 [Node.js core (node:*)] — total 0.3%, self 0.3%</title><rect x="1268.0" y="1229" width="5.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Writable.uncork node:internal/streams/writable:522 [Node.js core (node:*)] — total 4.5%, self 0.0%</title><rect x="1278.5" y="1280" width="80.4" height="16" fill="#76b7b2" rx="1"/><text x="1280.5" y="1292">Writable.un…</text></g>
+<g><title>clearBuffer node:internal/streams/writable:746 [Node.js core (node:*)] — total 4.5%, self 0.1%</title><rect x="1278.5" y="1263" width="80.1" height="16" fill="#76b7b2" rx="1"/><text x="1280.5" y="1275">clearBuffer…</text></g>
+<g><title>doWrite node:internal/streams/writable:589 [Node.js core (node:*)] — total 4.4%, self 0.0%</title><rect x="1278.5" y="1246" width="78.3" height="16" fill="#76b7b2" rx="1"/><text x="1280.5" y="1258">doWrite nod…</text></g>
+<g><title>Socket._writev node:net:1330 [Node.js core (node:*)] — total 4.4%, self 0.0%</title><rect x="1278.5" y="1229" width="78.2" height="16" fill="#76b7b2" rx="1"/><text x="1280.5" y="1241">Socket._wri…</text></g>
+<g><title>Socket._writeGeneric node:net:1293 [Node.js core (node:*)] — total 4.4%, self 0.0%</title><rect x="1278.5" y="1212" width="78.2" height="16" fill="#76b7b2" rx="1"/><text x="1280.5" y="1224">Socket._wri…</text></g>
+<g><title>writevGeneric node:internal/stream_base_commons:72 [Node.js core (node:*)] — total 4.3%, self 0.2%</title><rect x="1279.2" y="1195" width="77.0" height="16" fill="#76b7b2" rx="1"/><text x="1281.2" y="1207">writevGene…</text></g>
+<g><title>afterWriteDispatched node:internal/stream_base_commons:132 [Node.js core (node:*)] — total 0.3%, self 0.1%</title><rect x="1279.2" y="1178" width="4.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>WritableState.onwrite node:internal/streams/writable:351 [Node.js core (node:*)] — total 0.2%, self 0.0%</title><rect x="1279.2" y="1161" width="2.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>onwrite node:internal/streams/writable:617 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="1279.2" y="1144" width="2.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>nextTick node:internal/process/task_queues:113 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1279.2" y="1127" width="0.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>writev [V8 / native (program)] — total 3.8%, self 3.8%</title><rect x="1284.0" y="1178" width="68.7" height="16" fill="#bab0ac" rx="1"/><text x="1286.0" y="1190">writev</text></g>
+<g><title>write_ node:_http_outgoing:959 [Node.js core (node:*)] — total 0.3%, self 0.1%</title><rect x="1359.3" y="1280" width="4.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_send node:_http_outgoing:400 [Node.js core (node:*)] — total 0.2%, self 0.0%</title><rect x="1359.3" y="1263" width="2.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_writeRaw node:_http_outgoing:426 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1359.3" y="1246" width="1.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_flushOutput node:_http_outgoing:1319 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1359.3" y="1229" width="1.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Writable.write node:internal/streams/writable:506 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1359.4" y="1212" width="0.7" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>_write node:internal/streams/writable:452 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1359.4" y="1195" width="0.7" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>writeOrBuffer node:internal/streams/writable:550 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1359.5" y="1178" width="0.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Socket._write node:net:1335 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1359.5" y="1161" width="0.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Socket._writeGeneric node:net:1293 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1359.5" y="1144" width="0.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>updateOutgoingData node:_http_server:871 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1360.9" y="1246" width="0.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>from node:buffer:337 [Node.js core (node:*)] — total 1.5%, self 0.0%</title><rect x="1367.0" y="1297" width="26.6" height="16" fill="#76b7b2" rx="1"/><text x="1369.0" y="1309">fr…</text></g>
+<g><title>fromString node:buffer:529 [Node.js core (node:*)] — total 1.5%, self 0.0%</title><rect x="1367.0" y="1280" width="26.6" height="16" fill="#76b7b2" rx="1"/><text x="1369.0" y="1292">fr…</text></g>
+<g><title>fromStringFast node:buffer:496 [Node.js core (node:*)] — total 1.5%, self 0.1%</title><rect x="1367.0" y="1263" width="26.6" height="16" fill="#76b7b2" rx="1"/><text x="1369.0" y="1275">fr…</text></g>
+<g><title>(anonymous) [V8 / native (program)] — total 0.4%, self 0.4%</title><rect x="1367.0" y="1246" width="7.0" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>createPool node:buffer:179 [Node.js core (node:*)] — total 0.2%, self 0.0%</title><rect x="1374.3" y="1246" width="4.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>createUnsafeBuffer node:internal/buffer:1106 [Node.js core (node:*)] — total 0.2%, self 0.2%</title><rect x="1374.3" y="1229" width="4.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>utf8Write node:internal/buffer:988 [Node.js core (node:*)] — total 0.8%, self 0.0%</title><rect x="1379.1" y="1246" width="13.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) [V8 / native (program)] — total 0.7%, self 0.7%</title><rect x="1379.1" y="1229" width="13.1" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>generateETag express/lib/utils.js:271 [express] — total 1.5%, self 0.0%</title><rect x="1394.0" y="1297" width="26.9" height="16" fill="#edc948" rx="1"/><text x="1396.0" y="1309">ge…</text></g>
+<g><title>etag etag/index.js:70 [etag] — total 1.5%, self 0.1%</title><rect x="1394.0" y="1280" width="26.9" height="16" fill="#ff9da7" rx="1"/><text x="1396.0" y="1292">et…</text></g>
+<g><title>entitytag etag/index.js:39 [etag] — total 1.3%, self 0.1%</title><rect x="1394.0" y="1263" width="23.1" height="16" fill="#ff9da7" rx="1"/><text x="1396.0" y="1275">en…</text></g>
+<g><title>createHash node:crypto:150 [Node.js core (node:*)] — total 0.5%, self 0.0%</title><rect x="1394.0" y="1246" width="8.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Hash node:internal/crypto/hash:112 [Node.js core (node:*)] — total 0.4%, self 0.1%</title><rect x="1394.0" y="1229" width="7.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Hash [V8 / native (program)] — total 0.3%, self 0.3%</title><rect x="1394.0" y="1212" width="5.4" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>digest node:internal/crypto/hash:204 [Node.js core (node:*)] — total 0.3%, self 0.0%</title><rect x="1402.5" y="1246" width="4.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>digest [V8 / native (program)] — total 0.2%, self 0.2%</title><rect x="1402.5" y="1229" width="4.1" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>update node:internal/crypto/hash:186 [Node.js core (node:*)] — total 0.5%, self 0.0%</title><rect x="1407.3" y="1246" width="8.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>update [V8 / native (program)] — total 0.5%, self 0.5%</title><rect x="1407.3" y="1229" width="8.4" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>isstats etag/index.js:104 [etag] — total 0.1%, self 0.1%</title><rect x="1417.4" y="1263" width="1.7" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>header express/lib/response.js:777 [express] — total 0.4%, self 0.2%</title><rect x="1421.2" y="1297" width="6.4" height="16" fill="#edc948" rx="1"/></g>
+<g><title>setHeader node:_http_outgoing:700 [Node.js core (node:*)] — total 0.2%, self 0.1%</title><rect x="1421.2" y="1280" width="2.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>checkInvalidHeaderChar node:_http_common:281 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="1421.2" y="1263" width="1.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>wrappedFn node:internal/errors:538 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1422.6" y="1263" width="0.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) node:_http_outgoing:670 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1422.6" y="1246" width="0.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>checkIsHttpToken node:_http_common:243 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1422.6" y="1229" width="0.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>res.get express/lib/response.js:811 [express] — total 0.2%, self 0.0%</title><rect x="1427.9" y="1297" width="3.2" height="16" fill="#edc948" rx="1"/></g>
+<g><title>getHeader node:_http_outgoing:801 [Node.js core (node:*)] — total 0.2%, self 0.2%</title><rect x="1427.9" y="1280" width="3.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>setCharset express/lib/utils.js:246 [express] — total 0.7%, self 0.1%</title><rect x="1431.3" y="1297" width="12.1" height="16" fill="#edc948" rx="1"/></g>
+<g><title>format content-type/index.js:65 [content-type] — total 0.2%, self 0.2%</title><rect x="1431.3" y="1280" width="3.5" height="16" fill="#8cd17d" rx="1"/></g>
+<g><title>parse content-type/index.js:106 [content-type] — total 0.4%, self 0.4%</title><rect x="1435.2" y="1280" width="6.6" height="16" fill="#8cd17d" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/observable/innerFrom.js:118 [rxjs] — total 1.1%, self 0.0%</title><rect x="1459.4" y="1365" width="20.2" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscriber.complete rxjs/dist/cjs/internal/Subscriber.js:63 [rxjs] — total 0.4%, self 0.0%</title><rect x="1459.4" y="1348" width="6.2" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>OperatorSubscriber._this._complete rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:54 [rxjs] — total 0.4%, self 0.0%</title><rect x="1459.4" y="1331" width="6.1" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/operators/switchMap.js:17 [rxjs] — total 0.2%, self 0.0%</title><rect x="1459.4" y="1314" width="4.0" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>checkComplete rxjs/dist/cjs/internal/operators/switchMap.js:12 [rxjs] — total 0.2%, self 0.0%</title><rect x="1459.4" y="1297" width="4.0" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscriber.complete rxjs/dist/cjs/internal/Subscriber.js:63 [rxjs] — total 0.2%, self 0.0%</title><rect x="1459.4" y="1280" width="3.8" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>OperatorSubscriber._this._complete rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:54 [rxjs] — total 0.2%, self 0.0%</title><rect x="1459.4" y="1263" width="3.8" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>OperatorSubscriber.unsubscribe rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:68 [rxjs] — total 0.2%, self 0.0%</title><rect x="1459.5" y="1246" width="3.5" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/operators/mergeInternals.js:32 [rxjs] — total 0.1%, self 0.0%</title><rect x="1459.5" y="1229" width="1.6" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>checkComplete rxjs/dist/cjs/internal/operators/mergeInternals.js:12 [rxjs] — total 0.1%, self 0.0%</title><rect x="1459.5" y="1212" width="1.5" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscriber.complete rxjs/dist/cjs/internal/Subscriber.js:63 [rxjs] — total 0.1%, self 0.0%</title><rect x="1459.5" y="1195" width="1.5" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>OperatorSubscriber._this._complete rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:54 [rxjs] — total 0.1%, self 0.0%</title><rect x="1459.5" y="1178" width="1.5" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>OperatorSubscriber.unsubscribe rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:68 [rxjs] — total 0.1%, self 0.0%</title><rect x="1459.6" y="1161" width="1.3" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/operators/mergeInternals.js:32 [rxjs] — total 0.1%, self 0.0%</title><rect x="1459.6" y="1144" width="0.6" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>checkComplete rxjs/dist/cjs/internal/operators/mergeInternals.js:12 [rxjs] — total 0.0%, self 0.0%</title><rect x="1459.6" y="1127" width="0.5" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscriber.complete rxjs/dist/cjs/internal/Subscriber.js:63 [rxjs] — total 0.0%, self 0.0%</title><rect x="1459.6" y="1110" width="0.5" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscriber._complete rxjs/dist/cjs/internal/Subscriber.js:90 [rxjs] — total 0.0%, self 0.0%</title><rect x="1459.6" y="1093" width="0.2" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscriber.unsubscribe rxjs/dist/cjs/internal/Subscriber.js:72 [rxjs] — total 0.0%, self 0.0%</title><rect x="1460.5" y="1144" width="0.3" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscription.unsubscribe rxjs/dist/cjs/internal/Subscription.js:46 [rxjs] — total 0.0%, self 0.0%</title><rect x="1460.5" y="1127" width="0.3" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscriber.unsubscribe rxjs/dist/cjs/internal/Subscriber.js:72 [rxjs] — total 0.1%, self 0.0%</title><rect x="1461.4" y="1229" width="1.6" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscription.unsubscribe rxjs/dist/cjs/internal/Subscription.js:46 [rxjs] — total 0.1%, self 0.1%</title><rect x="1461.4" y="1212" width="1.4" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>OperatorSubscriber.unsubscribe rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:68 [rxjs] — total 0.1%, self 0.0%</title><rect x="1463.7" y="1314" width="1.2" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscriber.unsubscribe rxjs/dist/cjs/internal/Subscriber.js:72 [rxjs] — total 0.1%, self 0.0%</title><rect x="1463.7" y="1297" width="1.2" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscription.unsubscribe rxjs/dist/cjs/internal/Subscription.js:46 [rxjs] — total 0.1%, self 0.0%</title><rect x="1463.7" y="1280" width="1.2" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscription.remove rxjs/dist/cjs/internal/Subscription.js:149 [rxjs] — total 0.1%, self 0.0%</title><rect x="1463.7" y="1263" width="0.7" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>arrRemove rxjs/dist/cjs/internal/util/arrRemove.js:4 [rxjs] — total 0.1%, self 0.1%</title><rect x="1463.7" y="1246" width="0.7" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscriber.next rxjs/dist/cjs/internal/Subscriber.js:46 [rxjs] — total 0.8%, self 0.0%</title><rect x="1465.9" y="1348" width="13.4" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>OperatorSubscriber._this._next rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:31 [rxjs] — total 0.7%, self 0.1%</title><rect x="1465.9" y="1331" width="13.0" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/operators/switchMap.js:13 [rxjs] — total 0.5%, self 0.1%</title><rect x="1465.9" y="1314" width="8.1" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) @nestjs/core/interceptors/interceptors-consumer.js:31 [@nestjs/core] — total 0.1%, self 0.1%</title><rect x="1465.9" y="1297" width="2.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>createOperatorSubscriber rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:20 [rxjs] — total 0.1%, self 0.0%</title><rect x="1468.3" y="1297" width="0.6" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>OperatorSubscriber rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:26 [rxjs] — total 0.0%, self 0.0%</title><rect x="1468.3" y="1280" width="0.2" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>innerFrom rxjs/dist/cjs/internal/observable/innerFrom.js:69 [rxjs] — total 0.0%, self 0.0%</title><rect x="1469.2" y="1297" width="0.3" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Observable.subscribe rxjs/dist/cjs/internal/Observable.js:23 [rxjs] — total 0.1%, self 0.0%</title><rect x="1469.7" y="1297" width="1.7" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>errorContext rxjs/dist/cjs/internal/util/errorContext.js:6 [rxjs] — total 0.1%, self 0.0%</title><rect x="1469.7" y="1280" width="1.6" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/Observable.js:26 [rxjs] — total 0.1%, self 0.0%</title><rect x="1469.7" y="1263" width="0.9" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Observable._trySubscribe rxjs/dist/cjs/internal/Observable.js:39 [rxjs] — total 0.0%, self 0.0%</title><rect x="1469.7" y="1246" width="0.5" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/observable/innerFrom.js:116 [rxjs] — total 0.0%, self 0.0%</title><rect x="1469.7" y="1229" width="0.3" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/operators/switchMap.js:17 [rxjs] — total 0.1%, self 0.0%</title><rect x="1474.3" y="1314" width="1.9" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscriber.next rxjs/dist/cjs/internal/Subscriber.js:46 [rxjs] — total 0.1%, self 0.0%</title><rect x="1474.3" y="1297" width="1.7" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>OperatorSubscriber._this._next rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:31 [rxjs] — total 0.1%, self 0.0%</title><rect x="1474.3" y="1280" width="1.4" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/operators/mergeInternals.js:22 [rxjs] — total 0.1%, self 0.0%</title><rect x="1474.3" y="1263" width="1.3" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscriber.next rxjs/dist/cjs/internal/Subscriber.js:46 [rxjs] — total 0.1%, self 0.0%</title><rect x="1474.3" y="1246" width="0.8" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>OperatorSubscriber._this._next rxjs/dist/cjs/internal/operators/OperatorSubscriber.js:31 [rxjs] — total 0.1%, self 0.0%</title><rect x="1474.3" y="1229" width="0.7" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) rxjs/dist/cjs/internal/operators/mergeInternals.js:22 [rxjs] — total 0.1%, self 0.0%</title><rect x="1474.3" y="1212" width="0.7" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>Subscriber.next rxjs/dist/cjs/internal/Subscriber.js:46 [rxjs] — total 0.0%, self 0.0%</title><rect x="1474.3" y="1195" width="0.2" height="16" fill="#a0cbe8" rx="1"/></g>
+<g><title>(anonymous) resilience/resilient-cache.service.js:52 [app: resilience/resilient-cache.service] — total 0.0%, self 0.0%</title><rect x="1479.8" y="1365" width="0.2" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>(anonymous) @nestjs/core/router/router-execution-context.js:40 [@nestjs/core] — total 0.0%, self 0.0%</title><rect x="1480.3" y="1365" width="0.3" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>findOne hotels/hotels.controller.js:32 [app: hotels/hotels.controller] — total 0.2%, self 0.1%</title><rect x="1481.0" y="1365" width="3.9" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>setHeader node:_http_outgoing:700 [Node.js core (node:*)] — total 0.2%, self 0.1%</title><rect x="1481.0" y="1348" width="2.7" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>checkInvalidHeaderChar node:_http_common:281 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1481.0" y="1331" width="0.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>wrappedFn node:internal/errors:538 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1481.5" y="1331" width="0.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) node:_http_outgoing:670 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1481.5" y="1314" width="0.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>checkIsHttpToken node:_http_common:243 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1481.5" y="1297" width="0.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>getOrSetJson cache/cache.service.js:67 [app: cache/cache.service] — total 4.4%, self 0.2%</title><rect x="1485.2" y="1365" width="79.3" height="16" fill="#f28e2b" rx="1"/><text x="1487.2" y="1377">getOrSetJso…</text></g>
+<g><title>(anonymous) rooms/rooms.service.js:66 [app: rooms/rooms.service] — total 0.1%, self 0.0%</title><rect x="1485.2" y="1348" width="2.3" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>search rooms/rooms.service.js:68 [app: rooms/rooms.service] — total 0.1%, self 0.0%</title><rect x="1485.2" y="1331" width="2.0" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>fanOutList sharding/shard-router.service.js:106 [app: sharding/shard-router.service] — total 0.1%, self 0.0%</title><rect x="1485.2" y="1314" width="1.8" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>fanOut sharding/shard-router.service.js:81 [app: sharding/shard-router.service] — total 0.1%, self 0.0%</title><rect x="1485.2" y="1297" width="1.8" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>(anonymous) sharding/shard-router.service.js:83 [app: sharding/shard-router.service] — total 0.1%, self 0.0%</title><rect x="1485.2" y="1280" width="1.5" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>read sharding/shard-router.service.js:114 [app: sharding/shard-router.service] — total 0.1%, self 0.0%</title><rect x="1485.2" y="1263" width="1.5" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>read database/db-router.service.js:97 [app: database/db-router.service] — total 0.1%, self 0.0%</title><rect x="1485.2" y="1246" width="1.5" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>readPrimary database/db-router.service.js:123 [app: database/db-router.service] — total 0.1%, self 0.0%</title><rect x="1485.2" y="1229" width="1.5" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>(anonymous) sharding/shard-router.service.js:85 [app: sharding/shard-router.service] — total 0.1%, self 0.0%</title><rect x="1485.2" y="1212" width="1.5" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>query rooms/rooms.service.js:71 [app: rooms/rooms.service] — total 0.1%, self 0.0%</title><rect x="1485.2" y="1195" width="1.2" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>(anonymous) @prisma/client/runtime/library.js:31 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1485.2" y="1178" width="0.3" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>descriptor.value @nestjs/common/services/logger.service.js:155 [@nestjs/common] — total 4.1%, self 0.1%</title><rect x="1487.8" y="1348" width="74.1" height="16" fill="#59a14f" rx="1"/><text x="1489.8" y="1360">descriptor…</text></g>
+<g><title>log @nestjs/common/services/logger.service.js:45 [@nestjs/common] — total 4.1%, self 0.2%</title><rect x="1487.8" y="1331" width="72.8" height="16" fill="#59a14f" rx="1"/><text x="1489.8" y="1343">log @nestj…</text></g>
+<g><title>log @nestjs/common/services/console-logger.service.js:37 [@nestjs/common] — total 3.8%, self 0.1%</title><rect x="1488.2" y="1314" width="68.8" height="16" fill="#59a14f" rx="1"/><text x="1490.2" y="1326">log @nest…</text></g>
+<g><title>getContextAndMessagesToPrint @nestjs/common/services/console-logger.service.js:183 [@nestjs/common] — total 0.0%, self 0.0%</title><rect x="1488.2" y="1297" width="0.4" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>isLevelEnabled @nestjs/common/services/console-logger.service.js:118 [@nestjs/common] — total 0.0%, self 0.0%</title><rect x="1488.9" y="1297" width="0.5" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>printMessages @nestjs/common/services/console-logger.service.js:125 [@nestjs/common] — total 3.7%, self 0.1%</title><rect x="1489.7" y="1297" width="65.7" height="16" fill="#59a14f" rx="1"/><text x="1491.7" y="1309">printMes…</text></g>
+<g><title>(anonymous) @nestjs/common/services/console-logger.service.js:126 [@nestjs/common] — total 3.6%, self 0.2%</title><rect x="1489.7" y="1280" width="64.0" height="16" fill="#59a14f" rx="1"/><text x="1491.7" y="1292">(anonymo…</text></g>
+<g><title>formatContext @nestjs/common/services/console-logger.service.js:138 [@nestjs/common] — total 0.2%, self 0.0%</title><rect x="1489.7" y="1263" width="3.3" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>(anonymous) @nestjs/common/utils/cli-colors.util.js:5 [@nestjs/common] — total 0.2%, self 0.0%</title><rect x="1489.7" y="1246" width="3.3" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>isColorAllowed @nestjs/common/utils/cli-colors.util.js:4 [@nestjs/common] — total 0.2%, self 0.2%</title><rect x="1489.7" y="1229" width="3.3" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>formatMessage @nestjs/common/services/console-logger.service.js:141 [@nestjs/common] — total 1.1%, self 0.0%</title><rect x="1493.3" y="1263" width="20.0" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>colorize @nestjs/common/services/console-logger.service.js:162 [@nestjs/common] — total 0.0%, self 0.0%</title><rect x="1493.3" y="1246" width="0.2" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>(anonymous) @nestjs/common/utils/cli-colors.util.js:5 [@nestjs/common] — total 0.0%, self 0.0%</title><rect x="1493.3" y="1229" width="0.2" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>isColorAllowed @nestjs/common/utils/cli-colors.util.js:4 [@nestjs/common] — total 0.0%, self 0.0%</title><rect x="1493.3" y="1212" width="0.2" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>getTimestamp @nestjs/common/services/console-logger.service.js:122 [@nestjs/common] — total 1.0%, self 1.0%</title><rect x="1493.8" y="1246" width="17.5" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>stringifyMessage @nestjs/common/services/console-logger.service.js:147 [@nestjs/common] — total 0.1%, self 0.0%</title><rect x="1511.6" y="1246" width="1.6" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>colorize @nestjs/common/services/console-logger.service.js:162 [@nestjs/common] — total 0.1%, self 0.0%</title><rect x="1511.6" y="1229" width="1.3" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>(anonymous) @nestjs/common/utils/cli-colors.util.js:5 [@nestjs/common] — total 0.1%, self 0.0%</title><rect x="1511.6" y="1212" width="1.3" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>isColorAllowed @nestjs/common/utils/cli-colors.util.js:4 [@nestjs/common] — total 0.1%, self 0.1%</title><rect x="1511.6" y="1195" width="1.3" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>updateAndGetTimestampDiff @nestjs/common/services/console-logger.service.js:172 [@nestjs/common] — total 0.1%, self 0.1%</title><rect x="1514.1" y="1263" width="1.2" height="16" fill="#59a14f" rx="1"/></g>
+<g><title>Writable.write node:internal/streams/writable:506 [Node.js core (node:*)] — total 1.9%, self 0.0%</title><rect x="1515.6" y="1263" width="34.6" height="16" fill="#76b7b2" rx="1"/><text x="1517.6" y="1275">Wri…</text></g>
+<g><title>_write node:internal/streams/writable:452 [Node.js core (node:*)] — total 1.9%, self 0.0%</title><rect x="1515.6" y="1246" width="34.1" height="16" fill="#76b7b2" rx="1"/><text x="1517.6" y="1258">_wr…</text></g>
+<g><title>writeOrBuffer node:internal/streams/writable:550 [Node.js core (node:*)] — total 1.9%, self 0.0%</title><rect x="1515.6" y="1229" width="33.5" height="16" fill="#76b7b2" rx="1"/><text x="1517.6" y="1241">wri…</text></g>
+<g><title>Socket._write node:net:1335 [Node.js core (node:*)] — total 1.9%, self 0.0%</title><rect x="1515.6" y="1212" width="33.5" height="16" fill="#76b7b2" rx="1"/><text x="1517.6" y="1224">Soc…</text></g>
+<g><title>Socket._writeGeneric node:net:1293 [Node.js core (node:*)] — total 1.9%, self 0.0%</title><rect x="1515.6" y="1195" width="33.5" height="16" fill="#76b7b2" rx="1"/><text x="1517.6" y="1207">Soc…</text></g>
+<g><title>_unrefTimer node:net:800 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="1515.6" y="1178" width="1.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>writeGeneric node:internal/stream_base_commons:93 [Node.js core (node:*)] — total 1.8%, self 0.0%</title><rect x="1516.9" y="1178" width="32.2" height="16" fill="#76b7b2" rx="1"/><text x="1518.9" y="1190">wri…</text></g>
+<g><title>writeUtf8String [V8 / native (program)] — total 1.8%, self 1.8%</title><rect x="1517.3" y="1161" width="31.4" height="16" fill="#bab0ac" rx="1"/><text x="1519.3" y="1173">wri…</text></g>
+<g><title>lookup resilience/resilient-cache.service.js:62 [app: resilience/resilient-cache.service] — total 2.8%, self 0.1%</title><rect x="1565.1" y="1365" width="50.2" height="16" fill="#f28e2b" rx="1"/><text x="1567.1" y="1377">lookup…</text></g>
+<g><title>fresh resilience/resilient-cache.service.js:175 [app: resilience/resilient-cache.service] — total 2.7%, self 0.0%</title><rect x="1565.1" y="1348" width="48.0" height="16" fill="#f28e2b" rx="1"/><text x="1567.1" y="1360">fresh …</text></g>
+<g><title>count resilience/resilience-config.service.js:69 [app: resilience/resilience-config.service] — total 2.7%, self 0.0%</title><rect x="1565.1" y="1331" width="47.7" height="16" fill="#f28e2b" rx="1"/><text x="1567.1" y="1343">count …</text></g>
+<g><title>(anonymous) ioredis/built/utils/Commander.js:74 [ioredis] — total 2.6%, self 0.1%</title><rect x="1565.1" y="1314" width="46.9" height="16" fill="#ff9da7" rx="1"/><text x="1567.1" y="1326">(anon…</text></g>
+<g><title>Command ioredis/built/Command.js:37 [ioredis] — total 0.2%, self 0.1%</title><rect x="1565.1" y="1297" width="2.9" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>initPromise ioredis/built/Command.js:275 [ioredis] — total 0.1%, self 0.0%</title><rect x="1565.1" y="1280" width="0.7" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>(anonymous) ioredis/built/Command.js:276 [ioredis] — total 0.0%, self 0.0%</title><rect x="1565.1" y="1263" width="0.6" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>stringifyArguments ioredis/built/Command.js:159 [ioredis] — total 0.0%, self 0.0%</title><rect x="1565.1" y="1246" width="0.5" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>sendCommand ioredis/built/Redis.js:338 [ioredis] — total 2.3%, self 0.1%</title><rect x="1568.4" y="1297" width="41.8" height="16" fill="#ff9da7" rx="1"/><text x="1570.4" y="1309">sendC…</text></g>
+<g><title>setTimeout ioredis/built/Command.js:191 [ioredis] — total 0.2%, self 0.0%</title><rect x="1568.9" y="1280" width="2.4" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>setTimeout node:timers:123 [Node.js core (node:*)] — total 0.2%, self 0.0%</title><rect x="1568.9" y="1263" width="2.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>insert node:internal/timers:426 [Node.js core (node:*)] — total 0.1%, self 0.1%</title><rect x="1568.9" y="1246" width="1.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Timeout node:internal/timers:218 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1570.5" y="1246" width="0.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>toWritable ioredis/built/Command.js:111 [ioredis] — total 0.0%, self 0.0%</title><rect x="1571.6" y="1280" width="0.4" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>Writable.write node:internal/streams/writable:506 [Node.js core (node:*)] — total 2.0%, self 0.0%</title><rect x="1572.3" y="1280" width="35.4" height="16" fill="#76b7b2" rx="1"/><text x="1574.3" y="1292">Writ…</text></g>
+<g><title>_write node:internal/streams/writable:452 [Node.js core (node:*)] — total 2.0%, self 0.0%</title><rect x="1572.3" y="1263" width="35.2" height="16" fill="#76b7b2" rx="1"/><text x="1574.3" y="1275">_wri…</text></g>
+<g><title>writeOrBuffer node:internal/streams/writable:550 [Node.js core (node:*)] — total 1.9%, self 0.0%</title><rect x="1572.3" y="1246" width="34.6" height="16" fill="#76b7b2" rx="1"/><text x="1574.3" y="1258">wri…</text></g>
+<g><title>Socket._write node:net:1335 [Node.js core (node:*)] — total 1.9%, self 0.0%</title><rect x="1572.3" y="1229" width="34.6" height="16" fill="#76b7b2" rx="1"/><text x="1574.3" y="1241">Soc…</text></g>
+<g><title>Socket._writeGeneric node:net:1293 [Node.js core (node:*)] — total 1.9%, self 0.0%</title><rect x="1572.3" y="1212" width="34.6" height="16" fill="#76b7b2" rx="1"/><text x="1574.3" y="1224">Soc…</text></g>
+<g><title>writeGeneric node:internal/stream_base_commons:93 [Node.js core (node:*)] — total 1.9%, self 0.0%</title><rect x="1572.4" y="1195" width="34.5" height="16" fill="#76b7b2" rx="1"/><text x="1574.4" y="1207">wri…</text></g>
+<g><title>afterWriteDispatched node:internal/stream_base_commons:132 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1572.4" y="1178" width="0.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>writeUtf8String [V8 / native (program)] — total 1.9%, self 1.9%</title><rect x="1572.8" y="1178" width="34.0" height="16" fill="#bab0ac" rx="1"/><text x="1574.8" y="1190">wri…</text></g>
+<g><title>read resilience/resilient-cache.service.js:179 [app: resilience/resilient-cache.service] — total 1.3%, self 1.3%</title><rect x="1615.7" y="1365" width="23.8" height="16" fill="#f28e2b" rx="1"/><text x="1617.7" y="1377">re…</text></g>
+<g><title>request @prisma/client/runtime/library.js:112 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1639.9" y="1365" width="0.7" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>(anonymous) @prisma/client/runtime/library.js:111 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1639.9" y="1348" width="0.7" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>custom_gc [V8 / native (program)] — total 0.1%, self 0.1%</title><rect x="1639.9" y="1331" width="0.7" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>search rooms/rooms.controller.js:33 [app: rooms/rooms.controller] — total 0.8%, self 0.2%</title><rect x="1640.9" y="1365" width="13.7" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>contentType express/lib/response.js:619 [express] — total 0.3%, self 0.0%</title><rect x="1640.9" y="1348" width="4.5" height="16" fill="#edc948" rx="1"/></g>
+<g><title>header express/lib/response.js:777 [express] — total 0.2%, self 0.1%</title><rect x="1640.9" y="1331" width="4.1" height="16" fill="#edc948" rx="1"/></g>
+<g><title>lookup mime/mime.js:102 [mime] — total 0.0%, self 0.0%</title><rect x="1640.9" y="1314" width="0.6" height="16" fill="#9c755f" rx="1"/></g>
+<g><title>setHeader node:_http_outgoing:700 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1641.8" y="1314" width="1.0" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>checkInvalidHeaderChar node:_http_common:281 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1641.8" y="1297" width="0.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>setHeader node:_http_outgoing:700 [Node.js core (node:*)] — total 0.4%, self 0.3%</title><rect x="1645.7" y="1348" width="6.2" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>checkInvalidHeaderChar node:_http_common:281 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1645.7" y="1331" width="0.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>wrappedFn node:internal/errors:538 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1646.6" y="1331" width="0.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) node:_http_outgoing:670 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1646.6" y="1314" width="0.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>checkIsHttpToken node:_http_common:243 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1646.6" y="1297" width="0.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>searchCached rooms/rooms.service.js:64 [app: rooms/rooms.service] — total 6.2%, self 0.2%</title><rect x="1655.0" y="1365" width="111.1" height="16" fill="#f28e2b" rx="1"/><text x="1657.0" y="1377">searchCached roo…</text></g>
+<g><title>getOrSetJson cache/cache.service.js:67 [app: cache/cache.service] — total 4.0%, self 0.0%</title><rect x="1655.0" y="1348" width="71.5" height="16" fill="#f28e2b" rx="1"/><text x="1657.0" y="1360">getOrSetJ…</text></g>
+<g><title>(anonymous) ioredis/built/utils/Commander.js:74 [ioredis] — total 3.9%, self 0.5%</title><rect x="1655.0" y="1331" width="70.6" height="16" fill="#ff9da7" rx="1"/><text x="1657.0" y="1343">(anonymou…</text></g>
+<g><title>Command ioredis/built/Command.js:37 [ioredis] — total 0.2%, self 0.2%</title><rect x="1655.0" y="1314" width="2.7" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>sendCommand ioredis/built/Redis.js:338 [ioredis] — total 3.2%, self 0.2%</title><rect x="1658.0" y="1314" width="57.7" height="16" fill="#ff9da7" rx="1"/><text x="1660.0" y="1326">sendCom…</text></g>
+<g><title>get ioredis/built/utils/debug.js:75 [ioredis] — total 0.1%, self 0.0%</title><rect x="1658.3" y="1297" width="1.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>get debug/src/common.js:125 [ioredis] — total 0.1%, self 0.1%</title><rect x="1658.3" y="1280" width="0.7" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>setTimeout ioredis/built/Command.js:191 [ioredis] — total 0.2%, self 0.0%</title><rect x="1660.0" y="1297" width="3.9" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>setTimeout node:timers:123 [Node.js core (node:*)] — total 0.2%, self 0.0%</title><rect x="1660.0" y="1280" width="3.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>insert node:internal/timers:426 [Node.js core (node:*)] — total 0.2%, self 0.1%</title><rect x="1660.0" y="1263" width="3.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>getLibuvNow [V8 / native (program)] — total 0.0%, self 0.0%</title><rect x="1660.0" y="1246" width="0.3" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>insert node:internal/priority_queue:22 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1660.6" y="1246" width="0.5" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>toWritable ioredis/built/Command.js:111 [ioredis] — total 0.1%, self 0.1%</title><rect x="1664.2" y="1297" width="2.2" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>byteLength node:buffer:854 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1664.2" y="1280" width="1.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) [V8 / native (program)] — total 0.1%, self 0.1%</title><rect x="1664.2" y="1263" width="1.3" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>Writable.write node:internal/streams/writable:506 [Node.js core (node:*)] — total 2.5%, self 0.0%</title><rect x="1666.8" y="1297" width="45.1" height="16" fill="#76b7b2" rx="1"/><text x="1668.8" y="1309">Writa…</text></g>
+<g><title>_write node:internal/streams/writable:452 [Node.js core (node:*)] — total 2.5%, self 0.0%</title><rect x="1666.8" y="1280" width="44.9" height="16" fill="#76b7b2" rx="1"/><text x="1668.8" y="1292">_writ…</text></g>
+<g><title>writeOrBuffer node:internal/streams/writable:550 [Node.js core (node:*)] — total 2.5%, self 0.0%</title><rect x="1666.8" y="1263" width="44.6" height="16" fill="#76b7b2" rx="1"/><text x="1668.8" y="1275">write…</text></g>
+<g><title>Socket._write node:net:1335 [Node.js core (node:*)] — total 2.5%, self 0.0%</title><rect x="1666.8" y="1246" width="44.6" height="16" fill="#76b7b2" rx="1"/><text x="1668.8" y="1258">Socke…</text></g>
+<g><title>Socket._writeGeneric node:net:1293 [Node.js core (node:*)] — total 2.5%, self 0.0%</title><rect x="1666.8" y="1229" width="44.6" height="16" fill="#76b7b2" rx="1"/><text x="1668.8" y="1241">Socke…</text></g>
+<g><title>_unrefTimer node:net:800 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1666.8" y="1212" width="0.3" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>writeGeneric node:internal/stream_base_commons:93 [Node.js core (node:*)] — total 2.5%, self 0.0%</title><rect x="1667.4" y="1212" width="44.0" height="16" fill="#76b7b2" rx="1"/><text x="1669.4" y="1224">write…</text></g>
+<g><title>afterWriteDispatched node:internal/stream_base_commons:132 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1667.4" y="1195" width="0.1" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>writeUtf8String [V8 / native (program)] — total 2.4%, self 2.4%</title><rect x="1667.8" y="1195" width="43.0" height="16" fill="#bab0ac" rx="1"/><text x="1669.8" y="1207">write…</text></g>
+<g><title>roomsSearch cache/cache-keys.js:20 [app: cache/cache-keys] — total 2.0%, self 0.2%</title><rect x="1726.8" y="1348" width="35.0" height="16" fill="#f28e2b" rx="1"/><text x="1728.8" y="1360">room…</text></g>
+<g><title>createHash node:crypto:150 [Node.js core (node:*)] — total 0.5%, self 0.1%</title><rect x="1726.8" y="1331" width="8.4" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Hash node:internal/crypto/hash:112 [Node.js core (node:*)] — total 0.4%, self 0.1%</title><rect x="1726.8" y="1314" width="6.7" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>Hash [V8 / native (program)] — total 0.3%, self 0.3%</title><rect x="1726.8" y="1297" width="4.4" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>digest node:internal/crypto/hash:204 [Node.js core (node:*)] — total 0.2%, self 0.0%</title><rect x="1735.5" y="1331" width="3.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>digest [V8 / native (program)] — total 0.2%, self 0.2%</title><rect x="1735.5" y="1314" width="3.3" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>normalizeSearchParams cache/cache-keys.js:7 [app: cache/cache-keys] — total 0.8%, self 0.8%</title><rect x="1739.6" y="1331" width="15.0" height="16" fill="#f28e2b" rx="1"/></g>
+<g><title>update node:internal/crypto/hash:186 [Node.js core (node:*)] — total 0.2%, self 0.0%</title><rect x="1754.9" y="1331" width="2.7" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>update [V8 / native (program)] — total 0.1%, self 0.1%</title><rect x="1754.9" y="1314" width="2.2" height="16" fill="#bab0ac" rx="1"/></g>
+<g><title>then @prisma/client/runtime/library.js:121 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1766.4" y="1365" width="1.9" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>o @prisma/client/runtime/library.js:121 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1766.4" y="1348" width="1.9" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>e._createPrismaPromise.action @prisma/client/runtime/library.js:31 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1766.4" y="1331" width="1.9" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>_request @prisma/client/runtime/library.js:130 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1766.4" y="1314" width="1.9" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>runInChildSpan @prisma/client/runtime/library.js:121 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1766.4" y="1297" width="1.9" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>runInChildSpan @prisma/client/runtime/library.js:121 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1766.4" y="1280" width="1.8" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>(anonymous) @prisma/client/runtime/library.js:130 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1766.4" y="1263" width="1.8" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>runInAsyncScope node:async_hooks:220 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1766.4" y="1246" width="1.8" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>(anonymous) @prisma/client/runtime/library.js:130 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1766.4" y="1229" width="1.8" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>a @prisma/client/runtime/library.js:130 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1766.4" y="1212" width="1.5" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>el @prisma/client/runtime/library.js:31 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1766.4" y="1195" width="1.5" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>_executeRequest @prisma/client/runtime/library.js:130 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1766.4" y="1178" width="1.4" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>request @prisma/client/runtime/library.js:121 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1766.6" y="1161" width="0.1" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>request @prisma/client/runtime/library.js:121 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1766.6" y="1144" width="0.1" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>runInChildSpan @prisma/client/runtime/library.js:121 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1767.0" y="1161" width="0.8" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>runInChildSpan @prisma/client/runtime/library.js:121 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1767.0" y="1144" width="0.8" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>(anonymous) @prisma/client/runtime/library.js:130 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1767.0" y="1127" width="0.8" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>$n @prisma/client/runtime/library.js:29 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1767.0" y="1110" width="0.8" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Et @prisma/client/runtime/library.js:29 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1767.0" y="1093" width="0.7" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Ra @prisma/client/runtime/library.js:29 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1767.0" y="1076" width="0.4" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Sa @prisma/client/runtime/library.js:29 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1767.0" y="1059" width="0.4" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Ra @prisma/client/runtime/library.js:29 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1767.0" y="1042" width="0.4" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Sa @prisma/client/runtime/library.js:29 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1767.0" y="1025" width="0.4" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Ra @prisma/client/runtime/library.js:29 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1767.0" y="1008" width="0.4" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Sa @prisma/client/runtime/library.js:29 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1767.0" y="991" width="0.4" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Ra @prisma/client/runtime/library.js:29 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1767.0" y="974" width="0.4" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Sa @prisma/client/runtime/library.js:29 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1767.0" y="957" width="0.3" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>nm @prisma/client/runtime/library.js:29 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1767.0" y="940" width="0.3" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Sa @prisma/client/runtime/library.js:29 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1767.0" y="923" width="0.3" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Ra @prisma/client/runtime/library.js:29 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1767.0" y="906" width="0.3" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Sa @prisma/client/runtime/library.js:29 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1767.0" y="889" width="0.3" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Ra @prisma/client/runtime/library.js:29 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1767.0" y="872" width="0.2" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>processTimers node:internal/timers:603 [Node.js core (node:*)] — total 0.1%, self 0.0%</title><rect x="1793.8" y="1399" width="0.9" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>listOnTimeout node:internal/timers:623 [Node.js core (node:*)] — total 0.0%, self 0.0%</title><rect x="1793.8" y="1382" width="0.6" height="16" fill="#76b7b2" rx="1"/></g>
+<g><title>request @prisma/client/runtime/library.js:112 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1795.1" y="1399" width="2.1" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>parseEngineResponse @prisma/client/runtime/library.js:112 [@prisma/client] — total 0.1%, self 0.1%</title><rect x="1795.4" y="1382" width="1.8" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>resolveParamValue @nestjs/core/router/router-execution-context.js:144 [@nestjs/core] — total 0.0%, self 0.0%</title><rect x="1797.5" y="1399" width="0.1" height="16" fill="#ff9da7" rx="1"/></g>
+<g><title>singleLoader @prisma/client/runtime/library.js:121 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1797.9" y="1399" width="1.2" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>mapQueryEngineResult @prisma/client/runtime/library.js:121 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1797.9" y="1382" width="1.2" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>unpack @prisma/client/runtime/library.js:121 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1797.9" y="1365" width="1.1" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Vr @prisma/client/runtime/library.js:110 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1797.9" y="1348" width="1.0" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Vr @prisma/client/runtime/library.js:110 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1797.9" y="1331" width="1.0" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Km @prisma/client/runtime/library.js:110 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1797.9" y="1314" width="1.0" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Vr @prisma/client/runtime/library.js:110 [@prisma/client] — total 0.1%, self 0.0%</title><rect x="1797.9" y="1297" width="0.8" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>Hm @prisma/client/runtime/library.js:110 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1797.9" y="1280" width="0.5" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>then @prisma/client/runtime/library.js:121 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1799.4" y="1399" width="0.1" height="16" fill="#4e79a7" rx="1"/></g>
+<g><title>o @prisma/client/runtime/library.js:121 [@prisma/client] — total 0.0%, self 0.0%</title><rect x="1799.4" y="1382" width="0.1" height="16" fill="#4e79a7" rx="1"/></g>
+</svg>

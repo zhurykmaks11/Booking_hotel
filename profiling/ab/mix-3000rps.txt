@@ -1,0 +1,6 @@
+# RATE=3000 bash profiling/ab-fixed.sh before|after  (перевантаження сценарію A; 2 пари)
+# черговані пари before → after (profiling/use-version.sh), 2026-12-03; CPU/GC/час обробки — з /metrics процесів, затримки — k6
+before reqs=58750 cpu_ms/req=1.062 cpu_cores=2.08 gc_ms/req=0.123 | k6 rate=3000 rps=2589 dropped=12331 reqs=77674 p50=20.92 p95=2591.15 p99=3062.28 max=4957.3 ok=75.64%
+after  reqs=89328 cpu_ms/req=0.940 cpu_cores=2.80 gc_ms/req=0.086 | k6 rate=3000 rps=2978 dropped=674 reqs=89328 p50=2.46 p95=71.09 p99=586.15 max=956.5 ok=100.00%
+before reqs=87569 cpu_ms/req=1.034 cpu_cores=3.02 gc_ms/req=0.139 | k6 rate=3000 rps=2919 dropped=2433 reqs=87569 p50=17.20 p95=1890.44 p99=2487.12 max=2723.7 ok=100.00%
+after  reqs=89350 cpu_ms/req=0.980 cpu_cores=2.92 gc_ms/req=0.106 | k6 rate=3000 rps=2978 dropped=652 reqs=89350 p50=5.12 p95=101.44 p99=663.06 max=1450.6 ok=100.00%

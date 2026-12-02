@@ -1,0 +1,13 @@
+{
+  "windowSec": 30.2,
+  "requests": 9620,
+  "rps": 318.6,
+  "processCpuPercent": 53.6,
+  "cpuMsPerRequest": 1.683,
+  "gcPercentOfWall": 3.27,
+  "gcPauses": 1123,
+  "eventLoopLagP50Ms": 10.02,
+  "eventLoopLagP99Ms": 14.02,
+  "heapUsedMb": 28.6,
+  "rssMb": 131.8
+}

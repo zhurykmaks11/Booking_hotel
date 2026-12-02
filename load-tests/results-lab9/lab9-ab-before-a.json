@@ -1,0 +1,103 @@
+{
+  "name": "lab9-ab-before-a",
+  "scenario": "A",
+  "title": "Scenario A — Read-Intensive",
+  "finishedAt": "2026-12-02T22:12:55.335Z",
+  "config": {
+    "BASE_URL": "http://nginx",
+    "LEVELS": [
+      25,
+      50,
+      100,
+      200,
+      300
+    ],
+    "WARMUP": 30,
+    "WARMUP_VUS": 5,
+    "RAMP": 10,
+    "HOLD": 60,
+    "THINK": 0.1
+  },
+  "rows": [
+    {
+      "vus": 25,
+      "requests": 14513,
+      "rps": 241.88333333333333,
+      "iterationsPerSec": 241.88333333333333,
+      "avg": 2.663048841452499,
+      "p50": 2.320412,
+      "p95": 4.9051297999999965,
+      "p99": 9.61955919999999,
+      "max": 30.114771,
+      "errorRate": 0,
+      "errors5xx": 0,
+      "conflicts409": 0,
+      "networkErrors": 0,
+      "cacheHitRate": 98.07069523875145
+    },
+    {
+      "vus": 50,
+      "requests": 28943,
+      "rps": 482.3833333333333,
+      "iterationsPerSec": 482.3833333333333,
+      "avg": 2.9597481148464397,
+      "p50": 2.296475,
+      "p95": 5.708227199999999,
+      "p99": 12.523180579999943,
+      "max": 147.154648,
+      "errorRate": 0,
+      "errors5xx": 0,
+      "conflicts409": 0,
+      "networkErrors": 0,
+      "cacheHitRate": 99.00494074560343
+    },
+    {
+      "vus": 100,
+      "requests": 57960,
+      "rps": 966,
+      "iterationsPerSec": 966,
+      "avg": 2.9003054707384623,
+      "p50": 1.9835124999999998,
+      "p95": 6.6125204999999925,
+      "p99": 16.73931914999991,
+      "max": 130.001143,
+      "errorRate": 0,
+      "errors5xx": 0,
+      "conflicts409": 0,
+      "networkErrors": 0,
+      "cacheHitRate": 99.47377501725327
+    },
+    {
+      "vus": 200,
+      "requests": 113106,
+      "rps": 1885.1,
+      "iterationsPerSec": 1885.1,
+      "avg": 5.528897045585502,
+      "p50": 2.252831,
+      "p95": 15.10268,
+      "p99": 66.20789944999987,
+      "max": 456.97871,
+      "errorRate": 0,
+      "errors5xx": 0,
+      "conflicts409": 0,
+      "networkErrors": 0,
+      "cacheHitRate": 99.73034144961363
+    },
+    {
+      "vus": 300,
+      "requests": 152980,
+      "rps": 2549.6666666666665,
+      "iterationsPerSec": 2549.6666666666665,
+      "avg": 17.086494825153633,
+      "p50": 5.9563965,
+      "p95": 73.83885289999999,
+      "p99": 200.32315452999958,
+      "max": 830.656572,
+      "errorRate": 0,
+      "errors5xx": 0,
+      "conflicts409": 0,
+      "networkErrors": 0,
+      "cacheHitRate": 99.79409073081449
+    }
+  ]
+}

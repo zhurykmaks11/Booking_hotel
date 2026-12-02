@@ -1,0 +1,108 @@
+Pager usage is off.
+=== 1. GET /rooms/search (промах кешу): номери міста без перетину з активними бронюваннями — поточні дані
+ hotels | rooms | bookings 
+--------+-------+----------
+     20 |   200 |        0
+(1 row)
+
+                                                                                                        QUERY PLAN                                                                                                         
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Nested Loop Anti Join  (cost=9.68..24.20 rows=1 width=127) (actual time=0.048..0.124 rows=40 loops=1)
+   Buffers: shared hit=100
+   ->  Hash Join  (cost=9.53..23.55 rows=1 width=99) (actual time=0.025..0.071 rows=40 loops=1)
+         Hash Cond: (rooms."hotelId" = j0.id)
+         Buffers: shared hit=13
+         ->  Seq Scan on rooms  (cost=0.00..13.50 rows=200 width=99) (actual time=0.004..0.027 rows=200 loops=1)
+               Filter: (capacity >= 1)
+               Buffers: shared hit=11
+         ->  Hash  (cost=9.50..9.50 rows=2 width=32) (actual time=0.012..0.012 rows=4 loops=1)
+               Buckets: 1024  Batches: 1  Memory Usage: 9kB
+               Buffers: shared hit=2
+               ->  Bitmap Heap Scan on hotels j0  (cost=4.16..9.50 rows=2 width=32) (actual time=0.007..0.008 rows=4 loops=1)
+                     Recheck Cond: (city = 'Kyiv'::text)
+                     Filter: (id IS NOT NULL)
+                     Heap Blocks: exact=1
+                     Buffers: shared hit=2
+                     ->  Bitmap Index Scan on hotels_city_idx  (cost=0.00..4.16 rows=2 width=0) (actual time=0.004..0.004 rows=4 loops=1)
+                           Index Cond: (city = 'Kyiv'::text)
+                           Buffers: shared hit=1
+   ->  Index Scan using "bookings_roomId_checkInDate_checkOutDate_idx" on bookings t1  (cost=0.15..0.40 rows=1 width=32) (actual time=0.001..0.001 rows=0 loops=40)
+         Index Cond: (("roomId" = rooms.id) AND ("roomId" IS NOT NULL) AND ("checkInDate" < '2031-01-09 00:00:00'::timestamp without time zone) AND ("checkOutDate" > '2031-01-06 00:00:00'::timestamp without time zone))
+         Filter: (status = ANY ('{PENDING,CONFIRMED}'::"BookingStatus"[]))
+         Buffers: shared hit=80
+ Planning:
+   Buffers: shared hit=194
+ Planning Time: 0.547 ms
+ Execution Time: 0.174 ms
+(27 rows)
+
+=== 2. Той самий запит на більшому обсязі: +20 000 бронювань (у транзакції з ROLLBACK — дані не змінюються)
+    Перевірка індексного покриття: NOT EXISTS має йти по індексу bookings(roomId, checkInDate, checkOutDate), а не Seq Scan
+BEGIN
+INSERT 0 20000
+ANALYZE
+                                                                                                        QUERY PLAN                                                                                                         
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Nested Loop Anti Join  (cost=9.94..25.27 rows=1 width=127) (actual time=0.031..0.475 rows=40 loops=1)
+   Buffers: shared hit=192
+   ->  Hash Join  (cost=9.53..23.55 rows=1 width=99) (actual time=0.018..0.089 rows=40 loops=1)
+         Hash Cond: (rooms."hotelId" = j0.id)
+         Buffers: shared hit=13
+         ->  Seq Scan on rooms  (cost=0.00..13.50 rows=200 width=99) (actual time=0.005..0.041 rows=200 loops=1)
+               Filter: (capacity >= 1)
+               Buffers: shared hit=11
+         ->  Hash  (cost=9.50..9.50 rows=2 width=32) (actual time=0.009..0.010 rows=4 loops=1)
+               Buckets: 1024  Batches: 1  Memory Usage: 9kB
+               Buffers: shared hit=2
+               ->  Bitmap Heap Scan on hotels j0  (cost=4.16..9.50 rows=2 width=32) (actual time=0.006..0.007 rows=4 loops=1)
+                     Recheck Cond: (city = 'Kyiv'::text)
+                     Filter: (id IS NOT NULL)
+                     Heap Blocks: exact=1
+                     Buffers: shared hit=2
+                     ->  Bitmap Index Scan on hotels_city_idx  (cost=0.00..4.16 rows=2 width=0) (actual time=0.003..0.003 rows=4 loops=1)
+                           Index Cond: (city = 'Kyiv'::text)
+                           Buffers: shared hit=1
+   ->  Index Scan using "bookings_roomId_checkInDate_checkOutDate_idx" on bookings t1  (cost=0.41..11.96 rows=17 width=37) (actual time=0.009..0.009 rows=0 loops=40)
+         Index Cond: (("roomId" = rooms.id) AND ("roomId" IS NOT NULL) AND ("checkInDate" < '2031-01-09 00:00:00'::timestamp without time zone) AND ("checkOutDate" > '2031-01-06 00:00:00'::timestamp without time zone))
+         Filter: (status = ANY ('{PENDING,CONFIRMED}'::"BookingStatus"[]))
+         Rows Removed by Filter: 1
+         Buffers: shared hit=179
+ Planning:
+   Buffers: shared hit=64
+ Planning Time: 0.365 ms
+ Execution Time: 0.508 ms
+(28 rows)
+
+ROLLBACK
+=== 3. GET /hotels/:id (промах кешу): готель + його номери (Prisma робить два запити)
+                                                         QUERY PLAN                                                         
+----------------------------------------------------------------------------------------------------------------------------
+ Limit  (cost=0.15..8.17 rows=1 width=144) (actual time=0.007..0.008 rows=1 loops=1)
+   Buffers: shared hit=2
+   ->  Index Scan using hotels_pkey on hotels  (cost=0.15..8.17 rows=1 width=144) (actual time=0.007..0.007 rows=1 loops=1)
+         Index Cond: (id = '018a46a2-cb8f-497e-9312-52031a5d8d90'::text)
+         Buffers: shared hit=2
+ Planning Time: 0.032 ms
+ Execution Time: 0.015 ms
+(7 rows)
+
+                                            QUERY PLAN                                             
+---------------------------------------------------------------------------------------------------
+ Seq Scan on rooms  (cost=0.00..13.50 rows=10 width=99) (actual time=0.012..0.025 rows=10 loops=1)
+   Filter: ("hotelId" = '018a46a2-cb8f-497e-9312-52031a5d8d90'::text)
+   Rows Removed by Filter: 190
+   Buffers: shared hit=11
+ Planning Time: 0.045 ms
+ Execution Time: 0.079 ms
+(6 rows)
+
+=== 4. Найдорожчі запити за останній прогін (pg_stat_statements)
+ calls | total_ms | mean_ms |                                                          query                                                           
+-------+----------+---------+--------------------------------------------------------------------------------------------------------------------------
+  2452 |    372.1 |   0.152 | SELECT "public"."rooms"."id", "public"."rooms"."hotelId", "public"."rooms"."roomNumber", "public"."rooms"."type"::text, 
+     1 |    246.8 | 246.778 | INSERT INTO bookings (id, "roomId", "guestId", "checkInDate", "checkOutDate", status, "totalPrice") SELECT gen_random_uu
+  2452 |     68.4 |   0.028 | SELECT "public"."hotels"."id", "public"."hotels"."name", "public"."hotels"."address", "public"."hotels"."city", "public"
+     1 |     43.8 |  43.832 | ANALYZE bookings
+   200 |     30.2 |   0.151 | INSERT INTO "public"."rooms" ("id","hotelId","roomNumber","type","pricePerNight","capacity","createdAt") VALUES ($1,$2,$
+(5 rows)
+

@@ -1,0 +1,8 @@
+# MODE=search VUS=64 bash profiling/ab-fixed.sh before|after  (пошук на одному інстансі до насичення)
+# черговані пари before → after (profiling/use-version.sh), 2026-12-03; CPU/GC/час обробки — з /metrics процесів, затримки — k6
+before reqs=30087 cpu_ms/req=1.000 app_mean_ms=31.871 gc_ms/req=0.094 | k6 vus=64 rps=1003 reqs=30087 avg=63.74 p50=61.23 p95=97.00 p99=119.29 max=908.4 ok=100.00%
+after  reqs=41117 cpu_ms/req=0.731 app_mean_ms=24.474 gc_ms/req=0.079 | k6 vus=64 rps=1371 reqs=41117 avg=46.60 p50=35.68 p95=84.12 p99=105.66 max=625.1 ok=100.00%
+before reqs=31229 cpu_ms/req=0.963 app_mean_ms=32.139 gc_ms/req=0.086 | k6 vus=64 rps=1041 reqs=31229 avg=61.40 p50=56.75 p95=97.02 p99=113.59 max=875.6 ok=100.00%
+after  reqs=39064 cpu_ms/req=0.770 app_mean_ms=25.188 gc_ms/req=0.066 | k6 vus=64 rps=1302 reqs=39064 avg=49.05 p50=38.77 p95=85.70 p99=103.16 max=718.1 ok=100.00%
+before reqs=30020 cpu_ms/req=1.001 app_mean_ms=32.975 gc_ms/req=0.077 | k6 vus=64 rps=1001 reqs=30020 avg=63.89 p50=58.00 p95=105.20 p99=178.16 max=786.0 ok=100.00%
+after  reqs=39920 cpu_ms/req=0.755 app_mean_ms=24.975 gc_ms/req=0.065 | k6 vus=64 rps=1331 reqs=39920 avg=48.02 p50=37.29 p95=85.13 p99=98.35 max=704.2 ok=100.00%
