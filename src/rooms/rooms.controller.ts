@@ -30,10 +30,13 @@ export class RoomsController {
     @ApiOperation({ summary: 'Пошук вільних номерів за критеріями (місто, дати, кількість гостей)' })
     @ApiResponse({ status: 200, description: 'Список вільних номерів. Заголовок X-Cache: HIT (Redis) / MISS (БД) / BYPASS (Redis недоступний)' })
     async search(@Query() searchRoomDto: SearchRoomDto, @Res({ passthrough: true }) res: Response) {
-        const { data, cache, key } = await this.roomsService.searchCached(searchRoomDto);
+        const { json, cache, key } = await this.roomsService.searchCached(searchRoomDto);
         res.setHeader('X-Cache', cache);
         res.setHeader('X-Cache-Key', key);
-        return data;
+        // Лаб. №9: тіло — вже готовий JSON (з Redis як є). Із заданим Content-Type Nest віддає рядок через
+        // res.send без повторного JSON.stringify; заголовки й байти відповіді — ті самі, що й з res.json.
+        res.type('application/json');
+        return json;
     }
 
     @Get(':id')

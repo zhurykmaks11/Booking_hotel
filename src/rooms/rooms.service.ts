@@ -82,11 +82,12 @@ export class RoomsService {
      * GET /rooms/search через кеш (Cache-Aside).
      * Ключ містить поточну версію пошуку: після будь-якої мутації (бронювання, номери, готелі)
      * версія збільшується, і всі старі результати пошуку автоматично стають недосяжними.
-     * Кеш заповнюється з Primary, без Redis — eventual-читання з Replica (див. CacheService.getOrSet).
+     * Кеш заповнюється з Primary, без Redis — eventual-читання з Replica (див. CacheService.getOrSetJson).
+     * Лаб. №9: повертає готовий JSON — на HIT рядок з Redis іде у відповідь без розбору і повторної серіалізації.
      */
     async searchCached(dto: SearchRoomDto) {
         const version = await this.cache.getVersion(CacheKeys.searchVersion);
-        return this.cache.getOrSet(
+        return this.cache.getOrSetJson(
             CacheKeys.roomsSearch(version, dto),
             CacheTtl.roomsSearch,
             () => this.search(dto, Consistency.PRIMARY_PREFERRED),
