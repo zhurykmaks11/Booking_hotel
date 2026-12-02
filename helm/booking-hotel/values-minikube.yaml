@@ -6,7 +6,7 @@ api:
   image:
     repository: ghcr.io/zhurykmaks11/booking-hotel-api
     # 1.5.0 — перша версія з /metrics, JSON-логами і FAIL_RATE (Лаб. №7)
-    tag: "1.5.0"
+    tag: "1.6.0"
     pullPolicy: IfNotPresent
   # Лаб. №7: «погана версія» для демонстрації автоматичного відкату — FAIL_RATE: "0.5" + коміт.
   # Змінна в шаблоні пода, тож її зміна запускає новий реліз (canary + аналіз), як і зміна тега.
