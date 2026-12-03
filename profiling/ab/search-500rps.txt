@@ -1,0 +1,8 @@
+# MODE=search RATE=500 bash profiling/ab-fixed.sh before|after  (лише пошук, напряму в api-1)
+# черговані пари before → after (profiling/use-version.sh), 2026-12-03; CPU/GC/час обробки — з /metrics процесів, затримки — k6
+before reqs=15001 cpu_ms/req=1.125 app_mean_ms=1.370 gc_ms/req=0.079 | k6 rate=500 reqs=15001 avg=2.14 p50=1.04 p95=2.10 p99=43.61 max=127.8 ok=100.00%
+after  reqs=15001 cpu_ms/req=1.072 app_mean_ms=1.293 gc_ms/req=0.068 | k6 rate=500 reqs=15001 avg=2.03 p50=1.03 p95=2.05 p99=24.64 max=169.9 ok=100.00%
+before reqs=15001 cpu_ms/req=1.126 app_mean_ms=1.689 gc_ms/req=0.080 | k6 rate=500 reqs=15001 avg=2.80 p50=1.04 p95=2.40 p99=59.91 max=189.0 ok=100.00%
+after  reqs=15000 cpu_ms/req=1.042 app_mean_ms=1.093 gc_ms/req=0.065 | k6 rate=500 reqs=15000 avg=1.73 p50=1.02 p95=1.88 p99=15.41 max=115.5 ok=100.00%
+before reqs=15001 cpu_ms/req=1.132 app_mean_ms=1.499 gc_ms/req=0.080 | k6 rate=500 reqs=15001 avg=2.40 p50=1.05 p95=2.15 p99=46.17 max=184.1 ok=100.00%
+after  reqs=15001 cpu_ms/req=1.027 app_mean_ms=1.140 gc_ms/req=0.064 | k6 rate=500 reqs=15001 avg=1.84 p50=1.02 p95=1.85 p99=22.37 max=123.4 ok=100.00%

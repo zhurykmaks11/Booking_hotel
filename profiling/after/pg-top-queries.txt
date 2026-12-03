@@ -1,0 +1,13 @@
+ calls | total_ms | mean_ms | rows  |                                                                                                                 query                                                                                                                  
+-------+----------+---------+-------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+   605 |     81.4 |   0.134 | 19352 | SELECT "public"."rooms"."id", "public"."rooms"."hotelId", "public"."rooms"."roomNumber", "public"."rooms"."type"::text, "public"."rooms"."pricePerNight", "public"."rooms"."capacity", "public"."rooms"."createdAt" FROM "public"."roo
+   605 |     16.9 |   0.028 |  2420 | SELECT "public"."hotels"."id", "public"."hotels"."name", "public"."hotels"."address", "public"."hotels"."city", "public"."hotels"."rating", "public"."hotels"."createdAt" FROM "public"."hotels" WHERE "public"."hotels"."id" IN ($1,$
+   100 |      6.4 |   0.064 |   100 | INSERT INTO "public"."guests" ("id","fullName","email","createdAt") VALUES ($1,$2,$3,$4) RETURNING "public"."guests"."id", "public"."guests"."fullName", "public"."guests"."email", "public"."guests"."phone", "public"."guests"."crea
+   100 |      2.1 |   0.021 |     0 | SELECT "public"."guests"."id", "public"."guests"."fullName", "public"."guests"."email", "public"."guests"."phone", "public"."guests"."createdAt" FROM "public"."guests" WHERE ("public"."guests"."email" = $1 AND $4=$5) LIMIT $2 OFFS
+    10 |      1.9 |   0.194 |    10 | select coalesce(string_agg(state || $1 || n, $2), $3) from (select state, count(*) n from pg_stat_activity where datname = $4 and backend_type = $5 and pid <> pg_backend_pid() group by state order by state) s
+   186 |      1.1 |   0.006 |   186 | SELECT $1
+    20 |      1.0 |   0.050 |   200 | SELECT "public"."rooms"."id", "public"."rooms"."hotelId", "public"."rooms"."roomNumber", "public"."rooms"."type"::text, "public"."rooms"."pricePerNight", "public"."rooms"."capacity", "public"."rooms"."createdAt" FROM "public"."roo
+    20 |      0.5 |   0.025 |    20 | SELECT "public"."hotels"."id", "public"."hotels"."name", "public"."hotels"."address", "public"."hotels"."city", "public"."hotels"."rating", "public"."hotels"."createdAt" FROM "public"."hotels" WHERE ("public"."hotels"."id" = $1 AN
+     1 |      0.1 |   0.084 |     1 | select pg_stat_statements_reset()
+(9 rows)
+

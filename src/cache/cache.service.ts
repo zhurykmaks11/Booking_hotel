@@ -4,8 +4,12 @@ import { Redis } from 'ioredis';
 
 export type CacheStatus = 'HIT' | 'MISS' | 'BYPASS';
 
-export interface CacheResult<T> {
-    data: T;
+/** Серіалізація як у Express res.json (той самий JSON.stringify); undefined → null, щоб тіло завжди було валідним JSON. */
+const toJson = (value: unknown): string => JSON.stringify(value) ?? 'null';
+
+export interface CacheJsonResult {
+    /** Тіло відповіді — готовий JSON: рядок з Redis як є (HIT) або щойно серіалізований результат loader-а. */
+    json: string;
     cache: CacheStatus;
     key: string;
 }
@@ -85,16 +89,22 @@ export class CacheService implements OnModuleInit, OnModuleDestroy {
 
 
     /**
+     * Cache-Aside, що повертає вже серіалізований JSON (тіло HTTP-відповіді).
      * loader заповнює кеш (MISS), bypassLoader читає, коли Redis недоступний (BYPASS).
      * Лаб. №6: кеш заповнюється з Primary — інакше відстала Replica «отруїла» б кеш застарілими
      * даними на весь TTL; без кешу достатньо eventual-читання з Replica.
+     *
+     * Лаб. №9 (profiling/README.md): у Redis значення і так лежить JSON-рядком. Раніше HIT розбирав його
+     * (JSON.parse) у дерево об'єктів, а Express одразу серіалізував те саме дерево назад (JSON.stringify) —
+     * подвійна серіалізація ~15 КБ на кожен пошук і тимчасові об'єкти для GC. Тепер HIT віддає рядок як є,
+     * а MISS серіалізує результат один раз — той самий рядок іде і в Redis, і у відповідь.
      */
-    async getOrSet<T>(
+    async getOrSetJson<T>(
         key: string,
         ttl: { base: number; jitter: number },
         loader: () => Promise<T>,
         bypassLoader: () => Promise<T> = loader,
-    ): Promise<CacheResult<T>> {
+    ): Promise<CacheJsonResult> {
         if (!this.client || !this.isReady) {
             return this.bypass(key, bypassLoader);
         }
@@ -110,21 +120,21 @@ export class CacheService implements OnModuleInit, OnModuleDestroy {
         if (cached !== null) {
             this.stats.hits++;
             this.logger.log(`HIT ${key}`);
-            return { data: JSON.parse(cached) as T, cache: 'HIT', key };
+            return { json: cached, cache: 'HIT', key };
         }
 
-        const data = await loader();
+        const json = toJson(await loader());
         this.stats.misses++;
         const ttlSec = ttl.base + Math.floor(Math.random() * (ttl.jitter + 1));
 
         try {
-            await this.client.set(key, JSON.stringify(data), 'EX', ttlSec);
+            await this.client.set(key, json, 'EX', ttlSec);
             this.logger.log(`MISS ${key} → збережено на ${ttlSec}s`);
         } catch (err) {
             this.logRedisError('SET', err as Error);
         }
 
-        return { data, cache: 'MISS', key };
+        return { json, cache: 'MISS', key };
     }
 
     /** Поточна версія («покоління») для групи ключів; 0, якщо ключа ще немає або Redis недоступний. */
@@ -193,11 +203,11 @@ export class CacheService implements OnModuleInit, OnModuleDestroy {
         return { redis, ...this.stats };
     }
 
-    private async bypass<T>(key: string, loader: () => Promise<T>): Promise<CacheResult<T>> {
-        const data = await loader();
+    private async bypass<T>(key: string, loader: () => Promise<T>): Promise<CacheJsonResult> {
+        const json = toJson(await loader());
         this.stats.bypasses++;
         this.logger.warn(`BYPASS ${key} (Redis недоступний — читання напряму з БД)`);
-        return { data, cache: 'BYPASS', key };
+        return { json, cache: 'BYPASS', key };
     }
 
     /** Логуємо помилки Redis не частіше ніж раз на 10 с, щоб не засмічувати лог під час відмови. */

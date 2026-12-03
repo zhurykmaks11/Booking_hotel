@@ -1,0 +1,69 @@
+{
+  "name": "lab9-ab-before-1-a",
+  "scenario": "A",
+  "title": "Scenario A — Read-Intensive",
+  "finishedAt": "2026-12-02T22:31:59.758Z",
+  "config": {
+    "BASE_URL": "http://nginx",
+    "LEVELS": [
+      100,
+      200,
+      300
+    ],
+    "WARMUP": 30,
+    "WARMUP_VUS": 5,
+    "RAMP": 10,
+    "HOLD": 60,
+    "THINK": 0.1
+  },
+  "rows": [
+    {
+      "vus": 100,
+      "requests": 57750,
+      "rps": 962.5,
+      "iterationsPerSec": 962.5,
+      "avg": 3.2324793572987023,
+      "p50": 1.9657295000000001,
+      "p95": 7.048092299999994,
+      "p99": 26.085718000000092,
+      "max": 266.144773,
+      "errorRate": 0,
+      "errors5xx": 0,
+      "conflicts409": 0,
+      "networkErrors": 0,
+      "cacheHitRate": 99.4857142857143
+    },
+    {
+      "vus": 200,
+      "requests": 112663,
+      "rps": 1877.7166666666667,
+      "iterationsPerSec": 1877.7166666666667,
+      "avg": 5.950036252496419,
+      "p50": 2.480585,
+      "p95": 21.593882699999988,
+      "p99": 59.45189892000005,
+      "max": 307.069759,
+      "errorRate": 0,
+      "errors5xx": 0,
+      "conflicts409": 0,
+      "networkErrors": 0,
+      "cacheHitRate": 99.72573071904706
+    },
+    {
+      "vus": 300,
+      "requests": 153906,
+      "rps": 2565.1,
+      "iterationsPerSec": 2565.1,
+      "avg": 16.43940184664637,
+      "p50": 6.380511,
+      "p95": 70.31139875,
+      "p99": 185.74901475000047,
+      "max": 521.883676,
+      "errorRate": 0,
+      "errors5xx": 0,
+      "conflicts409": 0,
+      "networkErrors": 0,
+      "cacheHitRate": 99.79338037503412
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "lab9-after-a",
+  "scenario": "A",
+  "title": "Scenario A — Read-Intensive",
+  "finishedAt": "2026-12-02T22:17:41.045Z",
+  "config": {
+    "BASE_URL": "http://nginx",
+    "LEVELS": [
+      100
+    ],
+    "WARMUP": 30,
+    "WARMUP_VUS": 5,
+    "RAMP": 10,
+    "HOLD": 60,
+    "THINK": 0.1
+  },
+  "rows": [
+    {
+      "vus": 100,
+      "requests": 57669,
+      "rps": 961.15,
+      "iterationsPerSec": 961.15,
+      "avg": 3.3497287064281096,
+      "p50": 1.991571,
+      "p95": 6.988911399999999,
+      "p99": 27.700268599999994,
+      "max": 254.074818,
+      "errorRate": 0,
+      "errors5xx": 0,
+      "conflicts409": 0,
+      "networkErrors": 0,
+      "cacheHitRate": 99.4815238689764
+    }
+  ]
+}

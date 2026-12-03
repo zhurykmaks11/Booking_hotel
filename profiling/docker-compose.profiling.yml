@@ -1,0 +1,11 @@
+# Лаб. №9: api-1 з увімкненим V8 Inspector — до нього підключається profiling/tools/cpu-profile.mjs.
+# Ліміти (1 CPU / 512 МБ, пул 10 з'єднань) — ті самі, що в load-tests/docker-compose.loadtest.yml.
+# Порти відкриті лише на 127.0.0.1: інспектор дає повний доступ до процесу.
+#   docker compose -f docker-compose.yml -f load-tests/docker-compose.loadtest.yml -f profiling/docker-compose.profiling.yml up -d api-1
+# Без профілювання (A/B-прогони) api-1 перестворюється без цього файлу — inspector вимкнено.
+services:
+  api-1:
+    command: ["sh", "-c", "npx prisma migrate deploy && exec node --inspect=0.0.0.0:9229 dist/main"]
+    ports:
+      - "127.0.0.1:9229:9229"   # V8 Inspector (CPU-профіль)
+      - "127.0.0.1:3001:3000"   # /metrics цього інстансу (GC, event loop, CPU процесу)

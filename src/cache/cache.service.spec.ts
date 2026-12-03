@@ -40,22 +40,38 @@ describe('CacheService', () => {
     it('MISS: читає з БД і зберігає в Redis з TTL', async () => {
         const loader = jest.fn().mockResolvedValue({ id: 'h1', name: 'Hotel' });
 
-        const result = await service.getOrSet('booking:hotel:h1', ttl, loader);
+        const result = await service.getOrSetJson('booking:hotel:h1', ttl, loader);
 
         expect(result.cache).toBe('MISS');
-        expect(result.data).toEqual({ id: 'h1', name: 'Hotel' });
+        expect(JSON.parse(result.json)).toEqual({ id: 'h1', name: 'Hotel' });
         expect(loader).toHaveBeenCalledTimes(1);
-        expect(redis.set).toHaveBeenCalledWith('booking:hotel:h1', expect.any(String), 'EX', 60);
+        // Серіалізація одна: той самий рядок іде і в Redis, і у відповідь
+        expect(redis.set).toHaveBeenCalledWith('booking:hotel:h1', result.json, 'EX', 60);
+    });
+
+    it('HIT: віддає рядок з Redis як є — без JSON.parse і повторного JSON.stringify (Лаб. №9)', async () => {
+        const stored = '[{"id":"r1","pricePerNight":"900","hotel":{"city":"Kyiv"}}]';
+        redis.store.set('booking:rooms:search:v1:k', stored);
+        const parse = jest.spyOn(JSON, 'parse');
+        const stringify = jest.spyOn(JSON, 'stringify');
+
+        const result = await service.getOrSetJson('booking:rooms:search:v1:k', ttl, jest.fn());
+        const calls = { parse: parse.mock.calls.length, stringify: stringify.mock.calls.length };
+        parse.mockRestore();
+        stringify.mockRestore();
+
+        expect(result).toEqual({ json: stored, cache: 'HIT', key: 'booking:rooms:search:v1:k' });
+        expect(calls).toEqual({ parse: 0, stringify: 0 });
     });
 
     it('HIT: другий запит повертає дані з Redis без звернення до БД', async () => {
         const loader = jest.fn().mockResolvedValue({ id: 'h1' });
 
-        await service.getOrSet('booking:hotel:h1', ttl, loader);
-        const second = await service.getOrSet('booking:hotel:h1', ttl, loader);
+        await service.getOrSetJson('booking:hotel:h1', ttl, loader);
+        const second = await service.getOrSetJson('booking:hotel:h1', ttl, loader);
 
         expect(second.cache).toBe('HIT');
-        expect(second.data).toEqual({ id: 'h1' });
+        expect(JSON.parse(second.json)).toEqual({ id: 'h1' });
         expect(loader).toHaveBeenCalledTimes(1);
     });
 
@@ -63,10 +79,10 @@ describe('CacheService', () => {
         redis.status = 'reconnecting';
         const loader = jest.fn().mockResolvedValue({ id: 'h1' });
 
-        const result = await service.getOrSet('booking:hotel:h1', ttl, loader);
+        const result = await service.getOrSetJson('booking:hotel:h1', ttl, loader);
 
         expect(result.cache).toBe('BYPASS');
-        expect(result.data).toEqual({ id: 'h1' });
+        expect(JSON.parse(result.json)).toEqual({ id: 'h1' });
         expect(redis.get).not.toHaveBeenCalled();
     });
 
@@ -74,17 +90,17 @@ describe('CacheService', () => {
         redis.get.mockRejectedValueOnce(new Error('Connection is closed.'));
         const loader = jest.fn().mockResolvedValue({ id: 'h1' });
 
-        const result = await service.getOrSet('booking:hotel:h1', ttl, loader);
+        const result = await service.getOrSetJson('booking:hotel:h1', ttl, loader);
 
         expect(result.cache).toBe('BYPASS');
-        expect(result.data).toEqual({ id: 'h1' });
+        expect(JSON.parse(result.json)).toEqual({ id: 'h1' });
     });
 
     it('без REDIS_URL кеш вимкнено, але сервіс працює', async () => {
         const disabled = new CacheService();
         const loader = jest.fn().mockResolvedValue([1, 2, 3]);
 
-        const result = await disabled.getOrSet('k', ttl, loader);
+        const result = await disabled.getOrSetJson('k', ttl, loader);
 
         expect(result.cache).toBe('BYPASS');
         expect(disabled.getStats().redis).toBe('DISABLED');
@@ -92,14 +108,14 @@ describe('CacheService', () => {
 
     it('інвалідація: після invalidate наступне читання — знову MISS', async () => {
         const loader = jest.fn().mockResolvedValue({ name: 'old' });
-        await service.getOrSet('booking:hotel:h1', ttl, loader);
+        await service.getOrSetJson('booking:hotel:h1', ttl, loader);
 
         await service.invalidate('booking:hotel:h1');
         loader.mockResolvedValue({ name: 'new' });
-        const after = await service.getOrSet('booking:hotel:h1', ttl, loader);
+        const after = await service.getOrSetJson('booking:hotel:h1', ttl, loader);
 
         expect(after.cache).toBe('MISS');
-        expect(after.data).toEqual({ name: 'new' });
+        expect(JSON.parse(after.json)).toEqual({ name: 'new' });
     });
 
     it('bumpVersion змінює ключі пошуку (старі результати стають недосяжними)', async () => {

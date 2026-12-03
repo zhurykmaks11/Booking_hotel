@@ -1,0 +1,8 @@
+# bash profiling/ab-fixed.sh before|after  (MODE=mix RATE=2000: сценарій A через nginx, 3 інстанси)
+# черговані пари before → after (profiling/use-version.sh), 2026-12-03; CPU/GC/час обробки — з /metrics процесів, затримки — k6
+before reqs=59829 cpu_ms/req=1.197 cpu_cores=2.39 gc_ms/req=0.104 | k6 rate=2000 reqs=59829 p50=1.53 p95=43.86 p99=231.51 max=657.1 ok=100.00%
+after  reqs=59977 cpu_ms/req=1.080 cpu_cores=2.16 gc_ms/req=0.078 | k6 rate=2000 reqs=59977 p50=1.29 p95=18.16 p99=67.71 max=354.7 ok=100.00%
+before reqs=59971 cpu_ms/req=1.185 cpu_cores=2.37 gc_ms/req=0.103 | k6 rate=2000 reqs=59971 p50=1.47 p95=29.34 p99=132.72 max=531.1 ok=100.00%
+after  reqs=59977 cpu_ms/req=1.017 cpu_cores=2.03 gc_ms/req=0.072 | k6 rate=2000 reqs=59977 p50=1.19 p95=10.58 p99=76.08 max=367.6 ok=100.00%
+before reqs=59849 cpu_ms/req=1.133 cpu_cores=2.26 gc_ms/req=0.098 | k6 rate=2000 reqs=59849 p50=1.33 p95=30.20 p99=243.09 max=905.6 ok=100.00%
+after  reqs=60001 cpu_ms/req=0.997 cpu_cores=1.99 gc_ms/req=0.072 | k6 rate=2000 reqs=60001 p50=1.15 p95=7.83 p99=56.54 max=259.3 ok=100.00%
